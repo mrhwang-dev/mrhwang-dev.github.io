@@ -1,5 +1,7 @@
 # tools/live — 포트폴리오 자동 갱신 장치
 
+> **2026-12-17부터 자동 갱신은 꺼져 있습니다(황치웅 결정).** GitHub Actions 워크플로(`.github/workflows/live-update.yml`)를 지웠고, Pages는 다시 main 가지를 그대로 배포합니다. 사이트에는 저장소에 커밋된 수치와 사진이 보입니다. 값을 새로 맞추려면 아래 '실행 방법(이 서버)'의 fetch → capture → bake를 이 서버에서 돌린 뒤 커밋합니다. 아래 구조 설명은 워크플로를 쓰던 때 기준입니다.
+
 포트폴리오의 수치·날짜·갈무리 사진을 라이브 서비스(대학언론 허브 campuspress.kr, 대학언론인 네트워크 univjournalist.network) 기준으로 맞춥니다. 저장소에 커밋하지 않고, GitHub Actions가 사이트를 묶을 때 값을 채워 Pages에 배포합니다.
 
 ## 구조
