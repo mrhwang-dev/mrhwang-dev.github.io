@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>작업물 — 황치웅</title>
+<meta name="description" content="CPC 분류기, KoProof, 대학언론 허브 새 기능, 대학언론인 네트워크 현장 활동 기록.">
+<meta name="theme-color" content="#0E0E0E">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="top frame">
+<a class="mark" href="index.html">황치웅</a>
+<nav class="toc toc-plain" aria-label="주요 메뉴">
+<a href="index.html">처음</a>
+<a href="hub.html">대학언론 허브</a>
+<a href="works.html" aria-current="page">작업물</a>
+<a href="network.html">대언넷 홈페이지</a>
+<a href="column.html">칼럼</a>
+</nav>
+<nav class="langs" aria-label="언어">
+<a href="works.html" lang="ko" hreflang="ko" aria-current="page">한국어</a>
+<a href="en/works.html" lang="en" hreflang="en">English</a>
+<a href="ja/works.html" lang="ja" hreflang="ja">日本語</a>
+</nav>
+</header>
+
+<main id="main">
+
+<header class="art-hero frame">
+<div class="g12">
+<h1 class="h-mega">작업물</h1>
+</div>
+<nav class="windex" aria-label="작업물 차례">
+<ol>
+<li><a href="hub.html"><span class="wi-no">01</span><span class="wi-name">대학언론 허브</span><span class="wi-st">운영 중</span></a></li>
+<li><a href="#cpc"><span class="wi-no">02</span><span class="wi-name">CPC 분류기</span><span class="wi-st">공개 저장소</span></a></li>
+<li><a href="network.html"><span class="wi-no">03</span><span class="wi-name">대학언론인 네트워크 홈페이지</span><span class="wi-st">운영 중</span></a></li>
+<li><a href="#koproof"><span class="wi-no">04</span><span class="wi-name">KoProof</span><span class="wi-st">운영 중</span></a></li>
+<li><a href="#hub-features"><span class="wi-no">05</span><span class="wi-name">대학언론 허브 새 기능</span><span class="wi-st">운영·접수 중</span></a></li>
+<li><a href="#net-activities"><span class="wi-no">06</span><span class="wi-name">대학언론인 네트워크</span><span class="wi-st">현장 활동</span></a></li>
+</ol>
+</nav>
+</header>
+
+<!-- ========== 작업물 2 ========== -->
+<article id="cpc" class="wart" aria-labelledby="cpc-h">
+<header class="sec frame">
+<div class="sec-head g12">
+<p class="no" aria-hidden="true">02</p>
+<ul class="meta">
+<li>작업물 2</li>
+<li>CPC 분류기</li>
+<li>공개 저장소</li>
+</ul>
+<div class="head">
+<h2 id="cpc-h" class="h-xl">언어 모델 호출 없이 학보 기사 7개 분야를 나누다</h2>
+<p class="deck">대학언론 허브 기사를 대학·사회·문화·학술·사람·여론·방송 7개 분야로 나누는 분류기. 분류 기준과 정답 판정 조건을 정하고 코드를 MIT 라이선스로 공개했다.</p>
+<p class="byline"><span>기획·분류 기준·검증 <b>황치웅</b></span> <span>구현 <b>Claude</b></span> <span>2026년 11월 20일 코드 공개</span> <a href="https://github.com/mrhwang-dev/campus-press-classifier">github.com/mrhwang-dev/campus-press-classifier</a></p>
+</div>
+</div>
+</header>
+<div class="frame">
+<div class="g12">
+<figure class="plate plate-wide">
+<a href="img/cpc-github.jpg"><img loading="lazy" src="img/cpc-github.jpg" alt="GitHub의 campus-press-classifier 공개 저장소 화면. 파일 목록 옆 소개란에 '대학 언론 기사를 분야 7개로 나누는 분류기(CPC)'와 MIT 라이선스가 적혀 있다" width="1115" height="690"></a>
+<figcaption>github.com/mrhwang-dev/campus-press-classifier 저장소 화면, 2026년 12월 16일. <span class="nw">자동 갈무리</span></figcaption>
+</figure>
+<div class="lead">
+<p>대학언론 허브가 모은 기사 74만여 건(2026년 10월 30일 판 README 기준)을 매번 외부 언어 모델에 묻지 않고 분류하려고 만들었다. 외부 언어 모델이 기사 약 4만 9,000건에 붙인 분야를 교사 정답으로 삼아 분류기를 학습시켰다.</p>
+<p>2026년 10월 30일 판 기준, 사람 판정 정답 1,707건으로 교차 채점한 정확도는 CPC가 85.4%, 교사로 쓴 외부 언어 모델이 85.1%다. CPU 4스레드에서 초당 13~14건을 처리한다.</p>
+<p>저장소는 MIT 라이선스로 2026년 11월 20일 공개했다. 코드만 올렸고 모델 가중치와 학습·평가 자료는 넣지 않았다.</p>
+</div>
+</div>
+</div>
+<section class="sub frame" aria-labelledby="cpc-judge-h">
+<div class="sub-head g12">
+<h3 id="cpc-judge-h" class="sub-h">편집·기획 판단 3가지</h3>
+</div>
+<div class="g12">
+<div class="judges">
+<div class="judge">
+<h4><span class="j-no">하나,</span> <span class="j-claim">분야 경계와 방송국 예외를 표로 정했다.</span></h4>
+<p>대학·사회·문화·학술·사람·여론·방송 7개 분야에 들어갈 기사를 표로 정의했다. 대학 방송국이 낸 글은 모델을 거치지 않고 '방송'으로 두되 이름에 '신문방송'이 들어간 매체는 방송국으로 보지 않는다.</p>
+</div>
+<div class="judge">
+<h4><span class="j-no">둘,</span> <span class="j-claim">사람 정답의 기준을 먼저 걸었다.</span></h4>
+<p>확인 문제를 20건 이상 풀고 정답률이 70%에 못 미치면 판정에서 빼도록 했다. 두 명 이상 같은 답을 낸 기사만 정답으로 썼고 그 답이 '판단 불가'면 제외했다. 사람 판정이 쌓이면 마지막 층만 다시 맞춰 전체를 몇 분 안에 다시 판정한다.</p>
+</div>
+<div class="judge">
+<h4><span class="j-no">셋,</span> <span class="j-claim">모델 성적 옆에 사람끼리 일치율을 나란히 적었다.</span></h4>
+<p>같은 기사를 본 두 사람씩 2,940쌍의 일치율은 62.3%였다. 분류기 정확도(85.4%)와 외부 언어 모델 정확도(85.1%) 옆에 이 수치를 함께 밝혔다.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="sub frame" aria-labelledby="cpc-nums-h">
+<div class="sub-head g12">
+<h3 id="cpc-nums-h" class="sub-h">숫자로 본 CPC <span class="sub-note">(2026년 10월 30일 판, README 기준)</span></h3>
+</div>
+<div class="g12">
+<div class="trio">
+<p class="trio-a"><span class="fig-mid">85.4%</span><b>정확도: CPC</b></p>
+<p class="trio-b"><span class="fig-mid">85.1%</span>외부 언어 모델(교사)</p>
+<p class="trio-c"><span class="fig-mid">62.3%</span>사람끼리 일치율 (두 사람씩 2,940쌍)</p>
+<p class="trio-note">(사람 판정 정답 1,707건 교차 채점)</p>
+</div>
+<ul class="flist">
+<li>교사 정답: 기사 약 4만 9,000건</li>
+<li>처리 속도: CPU 4스레드 초당 13~14건</li>
+</ul>
+</div>
+</section>
+<section class="sub frame" aria-labelledby="cpc-credit-h">
+<div class="sub-head g12">
+<h3 id="cpc-credit-h" class="sub-h">크레딧</h3>
+</div>
+<dl class="credits credits-s">
+<div><dt>기획 · 분류 기준</dt><dd>황치웅</dd></div>
+<div><dt>구현</dt><dd>Claude</dd></div>
+<div><dt>검증</dt><dd>황치웅</dd></div>
+<div><dt>정답 판정</dt><dd>대학언론인 5명</dd></div>
+<div><dt>라이선스</dt><dd>MIT (코드만 공개)</dd></div>
+</dl>
+</section>
+<div class="frame wnext">
+<div class="g12">
+<a class="go" href="network.html"><span>다음 작업 — 대학언론인 네트워크 홈페이지</span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 16h22M18 8l8 8-8 8"/></svg></a>
+</div>
+</div>
+</article>
+
+<!-- ========== 작업물 4 ========== -->
+<article id="koproof" class="wart" aria-labelledby="koproof-h">
+<header class="sec frame">
+<div class="sec-head g12">
+<p class="no" aria-hidden="true">04</p>
+<ul class="meta">
+<li>작업물 4</li>
+<li>KoProof</li>
+<li>운영 중</li>
+</ul>
+<div class="head">
+<h2 id="koproof-h" class="h-xl">한국어 AI 검사기, 근거와 한계를 함께 밝히다</h2>
+<p class="deck">과제와 논문을 대상으로 한 한국어 AI 검사기. 확률 숫자만 띄우지 않고 의심 문장의 이유와 사람 글 근거를 원문 옆에 함께 보여 준다.</p>
+<p class="byline"><span>기획·운영 <b>황치웅</b></span> <span>구현 <b>Claude·Antigravity·Codex</b></span> <span>2026년 12월 5일 배포</span> <a href="https://koproof.overlap.news">koproof.overlap.news</a></p>
+</div>
+</div>
+</header>
+<div class="frame">
+<div class="g12">
+<figure class="plate plate-wide">
+<a href="img/koproof.jpg"><img loading="lazy" src="img/koproof.jpg" alt="KoProof 첫 화면. 왼쪽에 '과제부터 논문까지 근거로 판정합니다' 제목과 문서 18종·저장 안 함 안내, 오른쪽에 검사할 원고 입력 칸이 놓여 있다" width="1115" height="690"></a>
+<figcaption>koproof.overlap.news 첫 화면, 2026년 12월 16일. <span class="nw">자동 갈무리</span></figcaption>
+</figure>
+<div class="lead">
+<p>KoProof(koproof.overlap.news)는 HWP·PDF·DOCX 등 문서 18종을 검사하는 한국어 AI 검사기다. 가입 없이 무료로 검사하며 이용권 메뉴를 뒀다. 여러 파일은 한 번에 최대 100편까지 검사한다.</p>
+<p>첫 화면에 판정 방식과 한계를 함께 적었다. 확률 숫자만 띄우지 않고 의심 문장과 이유, 사람 글 근거를 원문 옆에 나란히 보여 준다. 사람 초안을 가볍게 다듬은 글은 놓칠 수 있으며 맞춤법과 띄어쓰기만 고친 글은 사람 글로 본다. 검사 결과만으로 징계 여부를 결정하지 말라고 안내한다.</p>
+<p>원문과 파일은 서버에 남기지 않고 판정에 필요한 본문만 외부 AI 서버에서 잠깐 처리한다. 학습 데이터 출처(과학기술정보통신부·NIA AI 허브)는 바닥글에 밝혔다.</p>
+<p>검증 수치는 자체 측정 값이다. 2026년 12월 5일 학습에 쓰지 않은 글 1,483편으로 쟀다. 사람 글을 AI 글로 잘못 본 비율은 0.89%(9/1,007편)이고, AI가 통째로 쓴 글은 99.72%(351/352편)를 찾아냈다. AI가 다듬은 글은 44.29%(31/70편)만 찾았다.</p>
+</div>
+</div>
+</div>
+<section class="sub frame" aria-labelledby="koproof-credit-h">
+<div class="sub-head g12">
+<h3 id="koproof-credit-h" class="sub-h">크레딧</h3>
+</div>
+<dl class="credits credits-s">
+<div><dt>기획 · 운영</dt><dd>황치웅 · 운영사 씨더블유씨 대표</dd></div>
+<div><dt>설계 · 구현</dt><dd>Claude·Antigravity·Codex</dd></div>
+<div><dt>검증</dt><dd>자체 측정 · 측정 스크립트 작성과 실행 Antigravity·Claude</dd></div>
+<div><dt>주소</dt><dd><a href="https://koproof.overlap.news">koproof.overlap.news</a></dd></div>
+</dl>
+</section>
+</article>
+
+<!-- ========== 작업물 5 ========== -->
+<article id="hub-features" class="wart" aria-labelledby="hf-h">
+<header class="sec frame">
+<div class="sec-head g12">
+<p class="no" aria-hidden="true">05</p>
+<ul class="meta">
+<li>작업물 5</li>
+<li>대학언론 허브 새 기능</li>
+<li>운영·접수 중</li>
+</ul>
+<div class="head">
+<h2 id="hf-h" class="h-xl">허브에 이달의 기사와 2027 행사 접수를 더하다</h2>
+<p class="deck">기사 검색을 넘어 달마다 한 편을 고르는 '이달의 기사'와 2027 대학언론인 콘퍼런스·어워드 접수 화면을 허브에 열었다.</p>
+<p class="byline"><span>기획·선정·검수 <b>황치웅</b></span> <span>구현 <b>Claude·Codex</b></span> <span>2026년 11~12월 공개</span> <a href="https://campuspress.kr">campuspress.kr</a></p>
+</div>
+</div>
+</header>
+<div class="frame">
+<div class="g12 pair">
+<figure class="plate plate-half">
+<a href="img/hub-monthly.jpg"><img loading="lazy" src="img/hub-monthly.jpg" alt="대학언론 허브 '이달의 기사' 화면. 2026년 1~12월 가운데 11월을 고른 상태로 선정 기사 사진과 제목, 요약, '원문 읽기' 버튼이 보인다" width="1115" height="690"></a>
+<figcaption>campuspress.kr/monthly 화면, 2026년 12월 16일. <span class="nw">자동 갈무리</span></figcaption>
+</figure>
+<figure class="plate plate-half">
+<a href="img/hub-awards-2027.jpg"><img loading="lazy" src="img/hub-awards-2027.jpg" alt="제2회 대학언론인 어워드 예선 접수 화면. 제목과 소개 아래 '출품하기' 버튼과 1월 22일(금) 23시 59분 마감 안내가 있고 오른쪽에 신문 일러스트가 놓여 있다" width="1115" height="690"></a>
+<figcaption>campuspress.kr/awards/2027 화면, 2026년 12월 16일. <span class="nw">자동 갈무리</span></figcaption>
+</figure>
+</div>
+</div>
+<section class="sub frame" aria-labelledby="hf-monthly-h">
+<div class="sub-head g12">
+<h3 id="hf-monthly-h" class="sub-h">이달의 기사</h3>
+</div>
+<div class="g12">
+<div class="lead">
+<p>2026년 11월 16일 허브에 '이달의 기사'(<a href="https://campuspress.kr/monthly">campuspress.kr/monthly</a>) 메뉴를 열었다. 편집자가 달마다 대학언론 기사 한 건과 고른 까닭을 함께 싣는 지면이다.</p>
+<p>2026년 12월 16일 기준 2026년 1월부터 11월까지 한 건씩 모두 11건이 실렸고 12월은 '고른 기사 없음' 상태다. 11월 기사는 부산대 채널PNU의 「[우리 안의 층] 10주마다 다시 계약서 쓰는 한국어 교원들」(2026년 11월 6일)이다. 후보 세 건과 고른 까닭의 초안은 AI가 낸다. 2026년 1~10월분은 황치웅이 후보 가운데 한 건씩 골랐고, 까닭은 AI 초안을 다듬어 실었다.</p>
+</div>
+</div>
+</section>
+<section class="sub frame" aria-labelledby="hf-events-h">
+<div class="sub-head g12">
+<h3 id="hf-events-h" class="sub-h">2027 콘퍼런스 「다음」 · 제2회 대학언론인 어워드 접수</h3>
+</div>
+<div class="g12">
+<div class="lead">
+<p>대학언론인 네트워크가 주최하는 2027년 연례 행사의 참가·출품 접수 화면을 2026년 12월 12일 허브에 열었다. 행사가 열리기 전이라 신청 인원과 출품 수는 아직 집계되지 않았다. 황치웅은 접수 화면의 요건을 정하고 검수했다. 접수 시작 시각과 첨부 파일 한도를 정했고 직접 시험 출품해 확인했다. 두 행사의 개인정보 담당도 맡았다.</p>
+<p><strong>2027 대학언론인 콘퍼런스 「다음」</strong>(<a href="https://campuspress.kr/conference/2027/about">campuspress.kr/conference/2027/about</a>)은 2027년 2월 13일 전남대학교에서 열린다. 라운드테이블과 제2회 대학언론인 어워드 본선 등을 다루며 허브 메뉴 '콘퍼런스(접수중)'에서 참가 신청을 받는다.</p>
+<p><strong>제2회 대학언론인 어워드</strong>(<a href="https://campuspress.kr/awards/2027">campuspress.kr/awards/2027</a>)는 2026년 12월 12일 정오부터 2027년 1월 22일 23시 59분까지 예선을 접수한다. 본선 진출 5팀은 1월 29일 발표하고 본선과 시상은 2월 13일 전남대학교 사회과학대학 별관 12호에서 치른다.</p>
+</div>
+</div>
+</section>
+<section class="sub frame" aria-labelledby="hf-judge-h">
+<div class="sub-head g12">
+<h3 id="hf-judge-h" class="sub-h">어워드 접수 화면의 공개 기준</h3>
+</div>
+<div class="g12">
+<div class="lead">
+<p>편집권 침해로 발행이 막혔거나 내용을 바꿔야 했던 작품도 출품할 수 있다. 발행이 막힌 작품은 취재원과 제보자의 신원을 가린 원고나 발췌본을 비공개로 받는다. 개인정보와 출품 자료는 접수일로부터 180일이 지나면 파기한다.</p>
+<p>예선 심사 질문은 네 가지다. 어떤 문제를 발견했나, 누구를 만나고 어떤 자료로 사실을 확인했나, 구성원이 문제를 이해하는 데 어떤 도움을 줬나, 보도 뒤 어떤 논의나 변화가 있었나를 본다.</p>
+</div>
+</div>
+</section>
+<section class="sub frame" aria-labelledby="hf-credit-h">
+<div class="sub-head g12">
+<h3 id="hf-credit-h" class="sub-h">크레딧</h3>
+</div>
+<dl class="credits credits-s">
+<div><dt>주최</dt><dd>대학언론인 네트워크</dd></div>
+<div><dt>이달의 기사 선정·해설 작성</dt><dd>2026년 1~10월분 선정 황치웅 · 후보와 까닭 초안 AI</dd></div>
+<div><dt>콘퍼런스·어워드 역할</dt><dd>접수 화면 요건 결정·검수, 개인정보 담당 황치웅</dd></div>
+<div><dt>접수 화면 구현</dt><dd>Claude·Codex</dd></div>
+</dl>
+</section>
+</article>
+
+<!-- ========== 작업물 6 ========== -->
+<article id="net-activities" class="wart" aria-labelledby="na-h">
+<header class="sec frame">
+<div class="sec-head g12">
+<p class="no" aria-hidden="true">06</p>
+<ul class="meta">
+<li>작업물 6</li>
+<li>대학언론인 네트워크 현장 활동</li>
+</ul>
+<div class="head">
+<h2 id="na-h" class="h-xl">강남대 언론 3사 진단과 실무 교육, 현장에서 돕다</h2>
+<p class="deck">대학언론인 네트워크에서 맡은 현장 컨설팅과 실무 교육 기록. 2026년 강남대 언론 3사를 진단했고 2021년 의장 시기에는 아카데미 특강과 학생회 캠프 출강을 운영했다.</p>
+<p class="byline"><span>담당 <b>황치웅·차종관</b></span> <span>주최 대학언론인 네트워크</span> <span>2021년 · 2026년 10월</span> <a href="https://univjournalist.network">univjournalist.network</a></p>
+</div>
+</div>
+</header>
+<div class="frame">
+<div class="g12">
+<figure class="plate plate-wide">
+<a href="img/net-consulting-kangnam.jpg"><img loading="lazy" src="img/net-consulting-kangnam.jpg" alt="대학언론인 네트워크 게시글 화면. 「강남대 대학언론 3사 - '대학언론 위기 극복 컨설팅' 수행」 제목 아래 2026.10.09, 황치웅·차종관 담당 표기와 본문이 이어진다" width="1115" height="690"></a>
+<figcaption>univjournalist.network/posts/0ktnJ4E 게시글 화면, 2026년 12월 16일. <span class="nw">자동 갈무리</span></figcaption>
+</figure>
+</div>
+</div>
+<section class="sub frame" aria-labelledby="na-kangnam-h">
+<div class="sub-head g12">
+<h3 id="na-kangnam-h" class="sub-h">강남대 대학언론 3사 위기 극복 컨설팅 <span class="sub-note">(2026년 10월)</span></h3>
+</div>
+<div class="g12">
+<div class="lead">
+<p>2026년 10월 9일 대학언론인 네트워크 집행위원으로 차종관 집행위원장과 함께 강남학보사·교육방송국·영자신문사 세 곳의 위기 극복 컨설팅을 맡았다. 44쪽 분량의 컨설팅 결과지와 교육자료, 실무참고자료 전반을 당일 전달했다. 결과지와 교육자료는 AI 없이 만들었다. 결과지는 공개하지 않았다.</p>
+<p><strong>거버넌스 진단</strong>에서는 조직 개편으로 언론 기구 위상이 낮아진 상황과 편집권 침해 문제를 점검했다. 다른 대학 규정을 참고해 학칙 개정 방안을 자문했다.</p>
+<p><strong>실무 교육과 지면 피드백</strong>에서는 취재 윤리, 기사 유형별 작성법과 발제법, 명예훼손·초상권 대응, 생성형 AI를 취재 보조 도구로 쓰는 법을 다뤘다. 최근 지면을 모두 검토해 보도자료 전재 관행, 헤드라인, 레이아웃, 문체·교열 기준을 짚었다. 기획 아이템 회의와 보도사진 실습, 온라인 속보 체제와 정기 대면 회의 운영 방안도 함께 논의했다.</p>
+<p>컨설팅 뒤에는 상시 멘토링과 원고 첨삭, 학칙·규정 개정안 전달로 후속 지원을 이어 가기로 했다. (출처: <a href="https://univjournalist.network/posts/0ktnJ4E">https://univjournalist.network/posts/0ktnJ4E</a>)</p>
+</div>
+</div>
+</section>
+<section class="sub frame" aria-labelledby="na-chair-h">
+<div class="sub-head g12">
+<h3 id="na-chair-h" class="sub-h">의장 시기 아카데미 클래스·출강 <span class="sub-note">(2021년)</span></h3>
+</div>
+<div class="g12">
+<div class="lead">
+<p>2021년 대학언론인 네트워크 의장 시절에는 시그니처 코스 1·2기 밖에도 현직 언론인 특강(아카데미 클래스)과 외부 출강을 맡아 운영했다(대언넷 게시글 담당 표기 <span class="nw">황치웅·차종관</span>).</p>
+</div>
+</div>
+<ol class="press events">
+<li><span class="p-date">2021년 5월 13일</span><span class="p-body"><a class="p-title" href="https://univjournalist.network/posts/PvtrrPq">대학언론인 아카데미 클래스 - '추적단 불꽃'의 디지털 성범죄 추적기</a></span></li>
+<li><span class="p-date">2021년 6월 22일</span><span class="p-body"><a class="p-title" href="https://univjournalist.network/posts/dzt77OD">대학언론인 아카데미 클래스 - 천관율 대담</a></span></li>
+<li><span class="p-date">2021년 7월 27일</span><span class="p-body"><a class="p-title" href="https://univjournalist.network/posts/rDtRReX">대학언론인 아카데미 클래스 - '씨리얼' 황민아 PD의 &lt;시선을 담는 영상, 시선을 비추는 사람&gt;</a></span></li>
+<li><span class="p-date">2021년 7월 31일</span><span class="p-body"><a class="p-title" href="https://univjournalist.network/posts/Yyt667W">제9회 전국대학학생회캠프 - '학생자치를 대하는 우리들의 자세' 출강</a></span></li>
+<li><span class="p-date">2021년 8월 25일</span><span class="p-body"><a class="p-title" href="https://univjournalist.network/posts/mbt77D3">대학언론인 아카데미 클래스 - 한겨레 김진철 기자의 &lt;글쓰기와 논작문&gt;</a></span></li>
+</ol>
+</section>
+<section class="sub frame" aria-labelledby="na-credit-h">
+<div class="sub-head g12">
+<h3 id="na-credit-h" class="sub-h">크레딧</h3>
+</div>
+<dl class="credits credits-s">
+<div><dt>강남대 컨설팅 담당</dt><dd>황치웅(집행위원) · 차종관(집행위원장)</dd></div>
+<div><dt>2021년 아카데미 클래스·출강 담당</dt><dd>황치웅(의장) · 차종관</dd></div>
+<div><dt>강남대 컨설팅 자료 AI 사용 여부</dt><dd>사용하지 않음</dd></div>
+<div><dt>주최·주관</dt><dd>대학언론인 네트워크</dd></div>
+</dl>
+</section>
+</article>
+
+<nav class="endnav frame" aria-label="다른 페이지">
+<div class="g12">
+<a class="go go-back" href="index.html"><span>처음으로</span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 16h22M18 8l8 8-8 8"/></svg></a>
+<a class="go" href="column.html"><span>칼럼 — AI와 일하는 방식</span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 16h22M18 8l8 8-8 8"/></svg></a>
+</div>
+</nav>
+
+</main>
+
+<footer class="colophon frame">
+<span>발행 황치웅</span>
+<span>최종 갱신 <time data-live="site.updated_at" datetime="2026-12-16">2026년 12월 16일</time></span>
+<span>기획·편집 황치웅 · 구현 Claude · 원고 다듬기 Antigravity</span>
+<span>GitHub Pages에서 발행</span>
+<span>연락 <a href="mailto:facti301@gmail.com">facti301@gmail.com</a></span>
+</footer>
+</body>
+</html>

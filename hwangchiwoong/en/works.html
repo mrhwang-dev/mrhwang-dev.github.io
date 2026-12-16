@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://mrhwang-dev.github.io/hwangchiwoong/en/works.html">
+<link rel="alternate" hreflang="ko" href="https://mrhwang-dev.github.io/hwangchiwoong/works.html">
+<link rel="alternate" hreflang="en" href="https://mrhwang-dev.github.io/hwangchiwoong/en/works.html">
+<link rel="alternate" hreflang="ja" href="https://mrhwang-dev.github.io/hwangchiwoong/ja/works.html">
+<link rel="alternate" hreflang="x-default" href="https://mrhwang-dev.github.io/hwangchiwoong/works.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Chiwoong Hwang">
+<meta property="og:title" content="Projects — Chiwoong Hwang">
+<meta property="og:description" content="A record of the CPC classifier, KoProof, new Campus Press Hub features and University Journalists Network fieldwork.">
+<meta property="og:url" content="https://mrhwang-dev.github.io/hwangchiwoong/en/works.html">
+<meta property="og:image" content="https://mrhwang-dev.github.io/hwangchiwoong/img/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<title>Projects — Chiwoong Hwang</title>
+<meta name="description" content="A record of the CPC classifier, KoProof, new Campus Press Hub features and University Journalists Network fieldwork.">
+<meta name="theme-color" content="#0E0E0E">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="preload" href="../fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top frame">
+<a class="mark" href="index.html">Chiwoong Hwang</a>
+<nav class="toc toc-plain" aria-label="Main menu">
+<a href="index.html">Home</a>
+<a href="hub.html">Campus Press Hub</a>
+<a href="works.html" aria-current="page">Projects</a>
+<a href="network.html">Network website</a>
+<a href="column.html">Column</a>
+</nav>
+<nav class="langs" aria-label="Language">
+<a href="../works.html" lang="ko" hreflang="ko">한국어</a>
+<a href="../en/works.html" lang="en" hreflang="en" aria-current="page">English</a>
+<a href="../ja/works.html" lang="ja" hreflang="ja">日本語</a>
+</nav>
+</header>
+
+<main id="main">
+
+<header class="art-hero frame">
+<div class="g12">
+<h1 class="h-mega">Projects</h1>
+</div>
+<nav class="windex" aria-label="Project index">
+<ol>
+<li><a href="hub.html"><span class="wi-no">01</span><span class="wi-name">Campus Press Hub</span><span class="wi-st">Live</span></a></li>
+<li><a href="#cpc"><span class="wi-no">02</span><span class="wi-name">CPC classifier</span><span class="wi-st">Public repository</span></a></li>
+<li><a href="network.html"><span class="wi-no">03</span><span class="wi-name">University Journalists Network website</span><span class="wi-st">Live</span></a></li>
+<li><a href="#koproof"><span class="wi-no">04</span><span class="wi-name">KoProof</span><span class="wi-st">Live</span></a></li>
+<li><a href="#hub-features"><span class="wi-no">05</span><span class="wi-name">New Campus Press Hub features</span><span class="wi-st">Live; entries open</span></a></li>
+<li><a href="#net-activities"><span class="wi-no">06</span><span class="wi-name">University Journalists Network</span><span class="wi-st">Fieldwork</span></a></li>
+</ol>
+</nav>
+</header>
+
+<article id="cpc" class="wart" aria-labelledby="cpc-h">
+<header class="sec frame">
+<div class="sec-head g12">
+<p class="no" aria-hidden="true">02</p>
+<ul class="meta">
+<li>Project 2</li>
+<li>CPC classifier</li>
+<li>Public repository</li>
+</ul>
+<div class="head">
+<h2 id="cpc-h" class="h-xl">Sorting campus stories into 7 sections without calling a language model</h2>
+<p class="deck">A classifier that sorts Campus Press Hub stories into 7 sections: campus, society, culture, academia, people, opinion and broadcast. I set the classification criteria and the rules for what counts as a correct answer, and released the code under the MIT license.</p>
+<p class="byline"><span>Planning, classification criteria and verification by <b>Chiwoong Hwang</b></span> <span>Built by <b>Claude</b></span> <span>Code released November 20, 2026</span> <a href="https://github.com/mrhwang-dev/campus-press-classifier">github.com/mrhwang-dev/campus-press-classifier</a></p>
+</div>
+</div>
+</header>
+<div class="frame">
+<div class="g12">
+<figure class="plate plate-wide">
+<a href="../img/cpc-github.jpg"><img loading="lazy" src="../img/cpc-github.jpg" alt="The public campus-press-classifier repository on GitHub. The About box beside the file list describes, in Korean, a classifier (CPC) that sorts student-press stories into 7 sections, and shows the MIT license" width="1115" height="690"></a>
+<figcaption>The github.com/mrhwang-dev/campus-press-classifier repository, December 16, 2026. <span class="nw">Captured automatically</span></figcaption>
+</figure>
+<div class="lead">
+<p>It was built to classify the 740,000-plus stories Campus Press Hub had collected (per the README of the October 30, 2026 version) without asking an outside language model every time. For training, the sections an outside language model had assigned to about 49,000 stories served as teacher labels.</p>
+<p>In the October 30, 2026 version, cross-scored against 1,707 human-labeled answers, CPC's accuracy is 85.4%, against 85.1% for the outside language model used as its teacher. It processes 13–14 stories per second on 4 CPU threads.</p>
+<p>The repository went public under the MIT license on November 20, 2026. It holds only the code; model weights and training and evaluation data are not included.</p>
+</div>
+</div>
+</div>
+<section class="sub frame" aria-labelledby="cpc-judge-h">
+<div class="sub-head g12">
+<h3 id="cpc-judge-h" class="sub-h">Three editorial and planning calls</h3>
+</div>
+<div class="g12">
+<div class="judges">
+<div class="judge">
+<h4><span class="j-no">One,</span> <span class="j-claim">I set section boundaries and the broadcaster exception in a table.</span></h4>
+<p>A table defines which stories belong in each of the 7 sections: campus, society, culture, academia, people, opinion and broadcast. Posts from campus broadcasters skip the model and go straight to “broadcast,” but outlets with “newspaper and broadcasting” (sinmun-bangsong) in their names don't count as broadcasters.</p>
+</div>
+<div class="judge">
+<h4><span class="j-no">Two,</span> <span class="j-claim">I set the bar for human answers first.</span></h4>
+<p>Any judge who scored under 70% after answering 20 or more check questions was to be dropped. Only stories where two or more people gave the same answer counted as correct answers, and those whose shared answer was “can't tell” were excluded. As human judgments accumulate, only the last layer is refit, and everything is re-judged within minutes.</p>
+</div>
+<div class="judge">
+<h4><span class="j-no">Three,</span> <span class="j-claim">I put human agreement right beside the model scores.</span></h4>
+<p>Across 2,940 pairs of people who judged the same story, agreement was 62.3%. That figure is published alongside the classifier's accuracy (85.4%) and the outside language model's (85.1%).</p>
+</div>
+</div>
+</div>
+</section>
+<section class="sub frame" aria-labelledby="cpc-nums-h">
+<div class="sub-head g12">
+<h3 id="cpc-nums-h" class="sub-h">CPC in numbers <span class="sub-note">(October 30, 2026 version, per the README)</span></h3>
+</div>
+<div class="g12">
+<div class="trio">
+<p class="trio-a"><span class="fig-mid">85.4%</span><b>Accuracy: CPC</b></p>
+<p class="trio-b"><span class="fig-mid">85.1%</span>Outside language model (teacher)</p>
+<p class="trio-c"><span class="fig-mid">62.3%</span>Agreement between people (2,940 pairs)</p>
+<p class="trio-note">(cross-scored against 1,707 human-labeled answers)</p>
+</div>
+<ul class="flist">
+<li>Teacher labels: about 49,000 stories</li>
+<li>Speed: 13–14 stories per second on 4 CPU threads</li>
+</ul>
+</div>
+</section>
+<section class="sub frame" aria-labelledby="cpc-credit-h">
+<div class="sub-head g12">
+<h3 id="cpc-credit-h" class="sub-h">Credits</h3>
+</div>
+<dl class="credits credits-s">
+<div><dt>Planning and classification criteria</dt><dd>Chiwoong Hwang</dd></div>
+<div><dt>Implementation</dt><dd>Claude</dd></div>
+<div><dt>Verification</dt><dd>Chiwoong Hwang</dd></div>
+<div><dt>Human labeling</dt><dd>Five university journalists</dd></div>
+<div><dt>License</dt><dd>MIT (code only)</dd></div>
+</dl>
+</section>
+<div class="frame wnext">
+<div class="g12">
+<a class="go" href="network.html"><span>Next project — University Journalists Network website</span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 16h22M18 8l8 8-8 8"/></svg></a>
+</div>
+</div>
+</article>
+
+<article id="koproof" class="wart" aria-labelledby="koproof-h">
+<header class="sec frame">
+<div class="sec-head g12">
+<p class="no" aria-hidden="true">04</p>
+<ul class="meta">
+<li>Project 4</li>
+<li>KoProof</li>
+<li>Live</li>
+</ul>
+<div class="head">
+<h2 id="koproof-h" class="h-xl">A Korean AI-writing detector that shows its evidence and its limits</h2>
+<p class="deck">A Korean AI-writing detector for assignments and theses. Instead of showing only a probability, it puts the reasons a sentence looks suspect, and evidence of human writing, next to the original text.</p>
+<p class="byline"><span>Planning and operations by <b>Chiwoong Hwang</b></span> <span>Built by <b>Claude, Antigravity and Codex</b></span> <span>Released December 5, 2026</span> <a href="https://koproof.overlap.news">koproof.overlap.news</a></p>
+</div>
+</div>
+</header>
+<div class="frame">
+<div class="g12">
+<figure class="plate plate-wide">
+<a href="../img/koproof.jpg"><img loading="lazy" src="../img/koproof.jpg" alt="KoProof front page. On the left, a Korean headline saying it judges everything from assignments to theses by evidence, with notes on 18 document formats and no storage; on the right, a box for the text to check" width="1115" height="690"></a>
+<figcaption>koproof.overlap.news front page, December 16, 2026. <span class="nw">Captured automatically</span></figcaption>
+</figure>
+<div class="lead">
+<p>KoProof (koproof.overlap.news) is a Korean AI-writing detector that checks 18 document formats, including HWP, PDF and DOCX. Checks are free and need no sign-up, and there is a menu for usage passes. Multiple files can be checked at once, up to 100 per batch.</p>
+<p>The front page explains both how it judges and where it falls short. Instead of showing only a probability, it lays suspect sentences, the reasons, and evidence of human writing side by side with the original. It may miss human drafts that were lightly polished, and it treats text whose only changes are spelling and spacing fixes as human-written. It advises against deciding on disciplinary action from the results alone.</p>
+<p>Original text and files are not kept on the server; only the text needed for a judgment is processed briefly on an outside AI server. The sources of the training data (Korea's Ministry of Science and ICT and NIA's AI Hub) are listed in the footer.</p>
+<p>The accuracy figures are self-measured. They come from a test on 1,483 texts not used in training, run on December 5, 2026. Human writing was wrongly flagged as AI 0.89% of the time (9 of 1,007). The checker caught 99.72% of texts written entirely by AI (351 of 352), but only 44.29% of texts that AI had polished (31 of 70).</p>
+</div>
+</div>
+</div>
+<section class="sub frame" aria-labelledby="koproof-credit-h">
+<div class="sub-head g12">
+<h3 id="koproof-credit-h" class="sub-h">Credits</h3>
+</div>
+<dl class="credits credits-s">
+<div><dt>Planning and operations</dt><dd>Chiwoong Hwang · owner of CWC, the operating business</dd></div>
+<div><dt>Design and implementation</dt><dd>Claude, Antigravity and Codex</dd></div>
+<div><dt>Verification</dt><dd>Self-measured · measurement scripts written and run by Antigravity and Claude</dd></div>
+<div><dt>Website</dt><dd><a href="https://koproof.overlap.news">koproof.overlap.news</a></dd></div>
+</dl>
+</section>
+</article>
+
+<article id="hub-features" class="wart" aria-labelledby="hf-h">
+<header class="sec frame">
+<div class="sec-head g12">
+<p class="no" aria-hidden="true">05</p>
+<ul class="meta">
+<li>Project 5</li>
+<li>New Campus Press Hub features</li>
+<li>Live; entries open</li>
+</ul>
+<div class="head">
+<h2 id="hf-h" class="h-xl">Adding Story of the Month and 2027 event sign-ups to the hub</h2>
+<p class="deck">Beyond story search, the hub now has Story of the Month, which picks one story each month, and sign-up pages for the 2027 University Journalists Conference and Awards.</p>
+<p class="byline"><span>Planning, selection and review by <b>Chiwoong Hwang</b></span> <span>Built by <b>Claude and Codex</b></span> <span>Launched November–December 2026</span> <a href="https://campuspress.kr">campuspress.kr</a></p>
+</div>
+</div>
+</header>
+<div class="frame">
+<div class="g12 pair">
+<figure class="plate plate-half">
+<a href="../img/hub-monthly.jpg"><img loading="lazy" src="../img/hub-monthly.jpg" alt="Campus Press Hub's Story of the Month page with November selected from January–December 2026, showing the chosen story's photo, headline, summary and a button to read the original" width="1115" height="690"></a>
+<figcaption>The campuspress.kr/monthly page, December 16, 2026. <span class="nw">Captured automatically</span></figcaption>
+</figure>
+<figure class="plate plate-half">
+<a href="../img/hub-awards-2027.jpg"><img loading="lazy" src="../img/hub-awards-2027.jpg" alt="Entry page for the preliminary round of the 2nd University Journalists Awards. Below the title and introduction are an entry button and a deadline notice for 11:59 p.m. on Friday, January 22, with a newspaper illustration on the right" width="1115" height="690"></a>
+<figcaption>The campuspress.kr/awards/2027 page, December 16, 2026. <span class="nw">Captured automatically</span></figcaption>
+</figure>
+</div>
+</div>
+<section class="sub frame" aria-labelledby="hf-monthly-h">
+<div class="sub-head g12">
+<h3 id="hf-monthly-h" class="sub-h">Story of the Month</h3>
+</div>
+<div class="g12">
+<div class="lead">
+<p>On November 16, 2026, the hub opened a Story of the Month section (<a href="https://campuspress.kr/monthly">campuspress.kr/monthly</a>). Each month an editor runs one student-press story together with the reasons for choosing it.</p>
+<p>As of December 16, 2026, it holds 11 stories, one for each month from January to November 2026; December shows “no story chosen.” November's pick is “[The layers among us] Korean-language instructors who sign a new contract every 10 weeks” (in Korean) from Channel PNU at Pusan National University (November 6, 2026). AI puts forward three candidates and drafts the reasons for choosing them. For January to October 2026, I picked one story a month from the candidates, and the reasons ran as edited versions of the AI drafts.</p>
+</div>
+</div>
+</section>
+<section class="sub frame" aria-labelledby="hf-events-h">
+<div class="sub-head g12">
+<h3 id="hf-events-h" class="sub-h">Sign-ups for the 2027 Conference, “Next,” and the 2nd University Journalists Awards</h3>
+</div>
+<div class="g12">
+<div class="lead">
+<p>On December 12, 2026, the hub opened registration and entry pages for the 2027 annual events hosted by the University Journalists Network. The events have not taken place yet, so registrations and entries have not been tallied. I set the requirements for the sign-up pages and reviewed them. I decided when sign-ups would open and how large attachments could be, then submitted a test entry myself to check. I am also the privacy contact for both events.</p>
+<p><strong>The 2027 University Journalists Conference, “Next”</strong> (<a href="https://campuspress.kr/conference/2027/about">campuspress.kr/conference/2027/about</a>), takes place on February 13, 2027, at Chonnam National University. The program includes roundtables and the final round of the 2nd University Journalists Awards. Registration is open under the hub's “Conference (open for registration)” menu.</p>
+<p><strong>The 2nd University Journalists Awards</strong> (<a href="https://campuspress.kr/awards/2027">campuspress.kr/awards/2027</a>) take preliminary-round entries from noon on December 12, 2026, to 11:59 p.m. on January 22, 2027. The five finalist teams will be announced on January 29, and the final round and ceremony will be held on February 13 in Room 12 of the College of Social Sciences annex at Chonnam National University.</p>
+</div>
+</div>
+</section>
+<section class="sub frame" aria-labelledby="hf-judge-h">
+<div class="sub-head g12">
+<h3 id="hf-judge-h" class="sub-h">Rules published on the awards entry page</h3>
+</div>
+<div class="g12">
+<div class="lead">
+<p>Work whose publication was blocked, or whose content had to be changed, because of interference with editorial independence is also eligible. For blocked work, a manuscript or excerpt with sources' and whistleblowers' identities masked is accepted privately. Personal data and entry materials are destroyed 180 days after submission.</p>
+<p>The preliminary round asks four questions: What problem did you find? Whom did you meet, and what records did you use to confirm the facts? How did the work help members of the community understand the problem? What discussion or change followed the reporting?</p>
+</div>
+</div>
+</section>
+<section class="sub frame" aria-labelledby="hf-credit-h">
+<div class="sub-head g12">
+<h3 id="hf-credit-h" class="sub-h">Credits</h3>
+</div>
+<dl class="credits credits-s">
+<div><dt>Host</dt><dd>University Journalists Network</dd></div>
+<div><dt>Story of the Month: selection and write-ups</dt><dd>Picks for January–October 2026: Chiwoong Hwang · Candidates and draft reasons: AI</dd></div>
+<div><dt>Role in the conference and awards</dt><dd>Sign-up page requirements and review, privacy contact: Chiwoong Hwang</dd></div>
+<div><dt>Sign-up pages built by</dt><dd>Claude and Codex</dd></div>
+</dl>
+</section>
+</article>
+
+<article id="net-activities" class="wart" aria-labelledby="na-h">
+<header class="sec frame">
+<div class="sec-head g12">
+<p class="no" aria-hidden="true">06</p>
+<ul class="meta">
+<li>Project 6</li>
+<li>University Journalists Network fieldwork</li>
+</ul>
+<div class="head">
+<h2 id="na-h" class="h-xl">On-site help: assessing and training three Kangnam University student outlets</h2>
+<p class="deck">A record of on-site consulting and hands-on training for the University Journalists Network: an assessment of three Kangnam University student outlets in 2026 and, as chair in 2021, Academy talks and a guest lecture at a student council camp.</p>
+<p class="byline"><span>Led by <b>Chiwoong Hwang and Cha Jong-gwan</b></span> <span>Hosted by the University Journalists Network</span> <span>2021 · October 2026</span> <a href="https://univjournalist.network">univjournalist.network</a></p>
+</div>
+</div>
+</header>
+<div class="frame">
+<div class="g12">
+<figure class="plate plate-wide">
+<a href="../img/net-consulting-kangnam.jpg"><img loading="lazy" src="../img/net-consulting-kangnam.jpg" alt="A University Journalists Network post about consulting for Kangnam University's three student outlets on overcoming the student-press crisis. Below the Korean title come the date 2026.10.09, a credit to Chiwoong Hwang and Cha Jong-gwan, and the text" width="1115" height="690"></a>
+<figcaption>Post at univjournalist.network/posts/0ktnJ4E, December 16, 2026. <span class="nw">Captured automatically</span></figcaption>
+</figure>
+</div>
+</div>
+<section class="sub frame" aria-labelledby="na-kangnam-h">
+<div class="sub-head g12">
+<h3 id="na-kangnam-h" class="sub-h">Crisis consulting for Kangnam University's three student outlets <span class="sub-note">(October 2026)</span></h3>
+</div>
+<div class="g12">
+<div class="lead">
+<p>On October 9, 2026, as an executive committee member of the University Journalists Network, I took on crisis consulting for three outlets at Kangnam University, the student newspaper, the educational broadcasting station and the English-language paper, together with executive committee chair Cha Jong-gwan. A 44-page consulting report, training materials and a full set of practical reference materials were handed over the same day. The report and training materials were written without AI. The report has not been made public.</p>
+<p><strong>The governance review</strong> looked at how a reorganization had lowered the standing of the student media bodies, and at interference with editorial independence. Drawing on other universities' rules, we advised on amending the school's regulations.</p>
+<p><strong>Hands-on training and feedback on recent issues</strong> covered reporting ethics, how to write and pitch each type of story, handling defamation and portrait-rights problems, and using generative AI as a reporting aid. A review of every recent issue pointed out the habit of running press releases verbatim, and looked at headlines, layout, and style and copy-editing standards. Story-planning meetings, news-photo practice, an online breaking-news setup and regular in-person meetings were also discussed.</p>
+<p>After the consulting, we agreed to keep supporting the outlets with ongoing mentoring, manuscript editing and draft amendments to the school's rules and regulations. (Source: <a href="https://univjournalist.network/posts/0ktnJ4E">https://univjournalist.network/posts/0ktnJ4E</a>)</p>
+</div>
+</div>
+</section>
+<section class="sub frame" aria-labelledby="na-chair-h">
+<div class="sub-head g12">
+<h3 id="na-chair-h" class="sub-h">Academy Classes and guest lectures as chair <span class="sub-note">(2021)</span></h3>
+</div>
+<div class="g12">
+<div class="lead">
+<p>As chair of the University Journalists Network in 2021, besides the first two cohorts of the signature course, I ran talks by working journalists (Academy Classes) and outside lectures (the Network's posts credit <span class="nw">Chiwoong Hwang and Cha Jong-gwan</span>).</p>
+</div>
+</div>
+<ol class="press events">
+<li><span class="p-date">May 13, 2021</span><span class="p-body"><a class="p-title" href="https://univjournalist.network/posts/PvtrrPq">University Journalists Academy Class: Team Flame on tracking digital sex crimes (in Korean)</a></span></li>
+<li><span class="p-date">June 22, 2021</span><span class="p-body"><a class="p-title" href="https://univjournalist.network/posts/dzt77OD">University Journalists Academy Class: a conversation with Cheon Gwan-yul (in Korean)</a></span></li>
+<li><span class="p-date">July 27, 2021</span><span class="p-body"><a class="p-title" href="https://univjournalist.network/posts/rDtRReX">University Journalists Academy Class: Hwang Min-a, producer at Ssirieol, on “Video that holds a gaze, people who shed light on it” (in Korean)</a></span></li>
+<li><span class="p-date">July 31, 2021</span><span class="p-body"><a class="p-title" href="https://univjournalist.network/posts/Yyt667W">9th National University Student Council Camp: guest lecture, “Our attitude toward student self-government” (in Korean)</a></span></li>
+<li><span class="p-date">August 25, 2021</span><span class="p-body"><a class="p-title" href="https://univjournalist.network/posts/mbt77D3">University Journalists Academy Class: Hankyoreh reporter Kim Jin-cheol on “Writing and essays” (in Korean)</a></span></li>
+</ol>
+</section>
+<section class="sub frame" aria-labelledby="na-credit-h">
+<div class="sub-head g12">
+<h3 id="na-credit-h" class="sub-h">Credits</h3>
+</div>
+<dl class="credits credits-s">
+<div><dt>Kangnam consulting led by</dt><dd>Chiwoong Hwang (executive committee member) · Cha Jong-gwan (executive committee chair)</dd></div>
+<div><dt>2021 Academy Classes and lectures led by</dt><dd>Chiwoong Hwang (chair) · Cha Jong-gwan</dd></div>
+<div><dt>AI use in the Kangnam consulting materials</dt><dd>None</dd></div>
+<div><dt>Host and organizer</dt><dd>University Journalists Network</dd></div>
+</dl>
+</section>
+</article>
+
+<nav class="endnav frame" aria-label="Other pages">
+<div class="g12">
+<a class="go go-back" href="index.html"><span>Back to home</span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 16h22M18 8l8 8-8 8"/></svg></a>
+<a class="go" href="column.html"><span>Column — Working with AI</span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 16h22M18 8l8 8-8 8"/></svg></a>
+</div>
+</nav>
+
+</main>
+
+<footer class="colophon frame">
+<span>Published by Chiwoong Hwang</span>
+<span>Last updated <time data-live="site.updated_at" datetime="2026-12-16">December 16, 2026</time></span>
+<span>Planning and editing: Chiwoong Hwang · Built by Claude · Copy edited by Antigravity</span>
+<span>Hosted on GitHub Pages</span>
+<span>Contact <a href="mailto:facti301@gmail.com">facti301@gmail.com</a></span>
+</footer>
+</body>
+</html>

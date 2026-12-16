@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-16T23:33:57+09:00",
+  "note": "자동 갱신 장치(tools/live)가 만든 파일입니다. 손으로 고치지 마십시오.",
+  "hub": {
+    "articles": {
+      "value": 881402,
+      "source": "https://campuspress.kr/articles",
+      "read_at": "2026-12-16T23:33:54+09:00",
+      "where": "바닥글 \"기사 N건\""
+    },
+    "articles_ko": {
+      "value": 730771,
+      "source": "https://campuspress.kr/articles",
+      "read_at": "2026-12-16T23:33:54+09:00",
+      "where": "/articles 목록 머리 \"국문 N건\""
+    },
+    "universities": {
+      "value": 233,
+      "source": "https://campuspress.kr/articles",
+      "read_at": "2026-12-16T23:33:54+09:00",
+      "where": "바닥글 \"대학 N곳\""
+    },
+    "outlets": {
+      "value": 477,
+      "source": "https://campuspress.kr/articles",
+      "read_at": "2026-12-16T23:33:54+09:00",
+      "where": "바닥글 \"언론 N곳\""
+    },
+    "collected_at": {
+      "value": "2026-12-16T12:41:05+09:00",
+      "source": "https://campuspress.kr/articles",
+      "read_at": "2026-12-16T23:33:54+09:00",
+      "where": "바닥글 \"마지막 수집\""
+    },
+    "stopped_outlets": {
+      "value": 14,
+      "source": "https://campuspress.kr/transparency",
+      "read_at": "2026-12-16T23:33:55+09:00",
+      "where": "\"수집을 멈춘 언론\""
+    },
+    "recent30": {
+      "value": {
+        "articles": 6098,
+        "universities": 155,
+        "outlets": 299,
+        "from": "2026-11-17",
+        "to": "2026-12-16"
+      },
+      "source": "https://campuspress.kr/transparency",
+      "read_at": "2026-12-16T23:33:55+09:00",
+      "where": "\"모은 기사의 분포\" 최근 30일"
+    },
+    "total": {
+      "value": {
+        "articles": 881402,
+        "universities": 233,
+        "outlets": 477,
+        "counted_at": "2026-12-16T20:18:00+09:00"
+      },
+      "source": "https://campuspress.kr/transparency",
+      "read_at": "2026-12-16T23:33:55+09:00",
+      "where": "\"모은 기사의 분포\" 전체 기간(바닥글과 맞춰 보는 값)"
+    },
+    "quarters": {
+      "value": [
+        {
+          "year": 2026,
+          "quarter": 4,
+          "from": "2026-10-01",
+          "to": "2026-12-16",
+          "in_progress": true,
+          "corrections": 3,
+          "byline": 0,
+          "exclusions": 0,
+          "processed": 3,
+          "avg": {
+            "under_one_day": true,
+            "days": null,
+            "none": false,
+            "label_ko": "하루 안"
+          }
+        }
+      ],
+      "source": "https://campuspress.kr/transparency",
+      "read_at": "2026-12-16T23:33:55+09:00",
+      "where": "\"분기 요청 처리\"(최근 분기가 맨 앞)",
+      "as_of": "2026-12-16"
+    }
+  },
+  "net": {
+    "activities": {
+      "value": 313,
+      "source": "https://univjournalist.network/",
+      "read_at": "2026-12-16T23:33:56+09:00",
+      "where": "홈 \"최신 활동 · 전체 N건 보기\""
+    }
+  },
+  "shots": {
+    "hub_home": {
+      "file": "hub-home.jpg",
+      "captured_at": "2026-12-16T23:35:34+09:00",
+      "source": "https://campuspress.kr/",
+      "size": [
+        1115,
+        690
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1115,
+        "height": 690
+      },
+      "bytes": 99453
+    },
+    "hub_home_m": {
+      "file": "hub-home-m.jpg",
+      "captured_at": "2026-12-16T23:35:34+09:00",
+      "source": "https://campuspress.kr/",
+      "size": [
+        568,
+        602
+      ],
+      "crop": {
+        "x": 0,
+        "y": 305,
+        "width": 568,
+        "height": 602
+      },
+      "bytes": 45616
+    },
+    "hub_issues": {
+      "file": "hub-issues.jpg",
+      "captured_at": "2026-12-16T23:35:40+09:00",
+      "source": "https://campuspress.kr/story",
+      "size": [
+        1176,
+        960
+      ],
+      "crop": {
+        "x": 0,
+        "y": 118,
+        "width": 1176,
+        "height": 960
+      },
+      "bytes": 152764
+    },
+    "hub_issues_m": {
+      "file": "hub-issues-m.jpg",
+      "captured_at": "2026-12-16T23:35:40+09:00",
+      "source": "https://campuspress.kr/story",
+      "size": [
+        548,
+        354
+      ],
+      "crop": {
+        "x": 31,
+        "y": 379,
+        "width": 548,
+        "height": 354
+      },
+      "bytes": 32825
+    },
+    "net_home": {
+      "file": "net-home.jpg",
+      "captured_at": "2026-12-16T23:35:44+09:00",
+      "source": "https://univjournalist.network/",
+      "size": [
+        1115,
+        610
+      ],
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1115,
+        "height": 610
+      },
+      "bytes": 94922
+    }
+  }
+}

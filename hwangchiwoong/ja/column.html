@@ -3,14 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://mrhwang-dev.github.io/hwangchiwoong/ja/column.html">
 <link rel="alternate" hreflang="ko" href="https://mrhwang-dev.github.io/hwangchiwoong/column.html">
 <link rel="alternate" hreflang="en" href="https://mrhwang-dev.github.io/hwangchiwoong/en/column.html">
 <link rel="alternate" hreflang="ja" href="https://mrhwang-dev.github.io/hwangchiwoong/ja/column.html">
 <link rel="alternate" hreflang="x-default" href="https://mrhwang-dev.github.io/hwangchiwoong/column.html">
-<link rel="canonical" href="https://mrhwang-dev.github.io/hwangchiwoong/ja/column.html">
-<link rel="icon" type="image/png" href="../img/favicon.png">
-<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
-<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="ファン・チウン">
 <meta property="og:title" content="コードを読めない編集者の仕事のルール ― ファン・チウン">
@@ -20,68 +17,109 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <title>コードを読めない編集者の仕事のルール ― ファン・チウン</title>
 <meta name="description" content="コードが読めないファン・チウンが、AIと仕事をするときに守る四つのルール。">
+<meta name="theme-color" content="#0E0E0E">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 <link rel="preload" href="../fonts/PretendardJP-subset.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../fonts/ShipporiMinchoB1-subset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../style-ja.css">
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
-<div class="page">
-<div class="wrap">
 
-<header class="topbar">
-<a class="logo" href="index.html">ファン・チウン</a>
-<nav class="nav topnav" aria-label="メインメニュー">
-<a href="index.html">1面</a>
+<header class="top frame">
+<a class="mark" href="index.html">ファン・チウン</a>
+<nav class="toc toc-plain" aria-label="メインメニュー">
+<a href="index.html">トップ</a>
 <a href="hub.html">Campus Press Hub</a>
+<a href="works.html">作品</a>
 <a href="network.html">ネットワークのサイト</a>
 <a href="column.html" aria-current="page">コラム</a>
-<span class="langs w5"><a href="../column.html" lang="ko" hreflang="ko">한국어</a> · <a href="../en/column.html" lang="en" hreflang="en">English</a> · <a href="../ja/column.html" lang="ja" hreflang="ja" aria-current="page">日本語</a></span>
+</nav>
+<nav class="langs" aria-label="言語">
+<a href="../column.html" lang="ko" hreflang="ko">한국어</a>
+<a href="../en/column.html" lang="en" hreflang="en">English</a>
+<a href="../ja/column.html" lang="ja" hreflang="ja" aria-current="page">日本語</a>
 </nav>
 </header>
 
-<main id="main" class="cols pt3">
+<main id="main">
 
-<div class="s12 mw920">
-<p class="kicker-l">コラム・AIとの仕事の進め方</p>
-<h1 class="hl h1-art">コードを読めない編集者の仕事のルール</h1>
-<p class="byline">文 ファン・チウン ／ 草稿 Claude ／ 2026年11月20日</p>
+<article class="col">
+<header class="art-hero frame">
+<div class="g12">
+<h1 class="h-mega">コードを読めない<span class="nw">編集者の</span>仕事のルール</h1>
+</div>
+<div class="art-under g12">
+<ul class="meta">
+<li>コラム</li>
+<li>AIとの仕事の進め方</li>
+</ul>
+<p class="byline col-byline"><span>文 <b>ファン・チウン</b></span> <span>草稿 <b>Claude</b></span> <span>2026年11月20日</span></p>
+</div>
+</header>
+
+<div class="frame">
+<div class="g12">
+<p class="col-open">私はコードが読めない。AIがつくったものが正しいかは、コードを見ても分からない。だから学生新聞で身につけたやり方で仕事をする。記事を出す前に事実を確かめるように、画面を出す前に自分で使ってみる。</p>
 </div>
 
-<article class="s8 body art">
-<p>私はコードが読めない。AIがつくったものが正しいかは、コードを見ても分からない。だから学生新聞で身につけたやり方で仕事をする。記事を出す前に事実を確かめるように、画面を出す前に自分で使ってみる。</p>
-<p><strong>一、仕事を分けて任せ、基準は自分で決める。</strong> 実装はClaudeが、文章の推敲はagy（Antigravity）が担う。二つは同じリポジトリで働くが、手を入れてよいファイルが違う。agyは原稿ファイルだけを直し、数字と日付は変えられない。このルールをリポジトリの案内文書に書いておいた。</p>
-<p><strong>二、分からないことは空けておかせる。</strong> AIは空欄をもっともらしい文で埋めようとする。自分の経験が入る場所は角括弧で空けておかせ、判断のつかない修正は推測せず「保留」にさせる。</p>
-<p><strong>三、結果は自分で押して確かめる。</strong> このポートフォリオに最初に載せた韓国大学新聞の記事リンクを押してみると、存在しない記事だと表示された。同じ出来事を報じた韓国日報の記事に差し替えた。</p>
-<p><strong>四、誤りは線を引いて残す。</strong> 自動チェックが2日で248回実行され1か月分の利用枠を使い切ったことも、データベースの料金が33ドル余計にかかったことも、<a href="hub.html#corrections">記事末の訂正欄</a>にそのまま残っている。</p>
-<p>この文章も同じやり方で書いた。草稿はClaudeが書き、直すところは私が決めた。</p>
+<section class="rule g12" aria-labelledby="rule-1">
+<h2 id="rule-1" class="rule-h"><span class="r-no">その一、</span> <span class="r-claim">仕事を分けて任せ、基準は自分で決める。</span></h2>
+<p class="r-body">実装はClaudeが、文章の推敲はAntigravityが担う。どちらも同じリポジトリで作業するが、手を入れてよいファイルが違う。Antigravityは原稿ファイルだけを直し、数字と日付は変えられない。このルールをリポジトリの案内文書に書いておいた。</p>
+</section>
+
+<section class="rule g12" aria-labelledby="rule-2">
+<h2 id="rule-2" class="rule-h"><span class="r-no">その二、</span> <span class="r-claim">分からないことは空けておかせる。</span></h2>
+<p class="r-body">AIは空欄をもっともらしい文で埋めようとする。自分の経験が入る場所は角括弧で空けておかせ、判断のつかない修正は推測せず「保留」にさせる。</p>
+</section>
+
+<section class="rule g12" aria-labelledby="rule-3">
+<h2 id="rule-3" class="rule-h"><span class="r-no">その三、</span> <span class="r-claim">結果は自分で押して確かめる。</span></h2>
+<p class="r-body">このポートフォリオに最初に載せた韓国大学新聞の記事リンクを押してみると、存在しない記事だと表示された。同じ出来事を報じた韓国日報の記事に差し替えた。</p>
+</section>
+
+<section class="rule g12" aria-labelledby="rule-4">
+<h2 id="rule-4" class="rule-h"><span class="r-no">その四、</span> <span class="r-claim">間違いは線を引いて残す。</span></h2>
+<p class="r-body">自動チェックが2日で248回実行され、1か月分の利用枠を使い切ったことも、データベースの料金が33ドル余計にかかったことも、<a href="hub.html#corrections">記事末の訂正欄</a>にそのまま残っている。</p>
+</section>
+
+<div class="g12">
+<p class="col-close">この文章も同じやり方で書いた。<strong>草稿はClaudeが書き、直すところは私が決めた。</strong></p>
+</div>
+</div>
+
+<section class="sub frame" aria-labelledby="col-credit-h">
+<div class="sub-head g12">
+<h2 id="col-credit-h" class="sub-h">クレジット</h2>
+</div>
+<dl class="credits">
+<div><dt>筆者</dt><dd>ファン・チウン</dd></div>
+<div><dt>草稿</dt><dd>Claude</dd></div>
+</dl>
+</section>
 </article>
 
-<aside class="s4 side">
-<div class="rule-box">
-<p class="label">クレジット</p>
-<dl class="credits">
-<dt class="b7">筆者</dt><dd class="m0">ファン・チウン</dd>
-<dt class="b7">草稿</dt><dd class="m0">Claude (AI)</dd>
-</dl>
+<nav class="endnav frame" aria-label="ほかのページ">
+<div class="g12">
+<a class="go go-back" href="index.html"><span>トップへ</span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 16h22M18 8l8 8-8 8"/></svg></a>
+<a class="go" href="hub.html"><span>作品1 ― Campus Press Hub</span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 16h22M18 8l8 8-8 8"/></svg></a>
 </div>
-</aside>
-
-<nav class="s12 endnav" aria-label="ほかの記事">
-<a class="tap" href="network.html">前の記事 ― ネットワークのサイト</a>
-<a class="tap" href="index.html">1面へ</a>
 </nav>
 
 </main>
-</div>
-</div>
-<footer class="wrap colophon">
-<div class="colophon-rule">
-<span>発行 ファン・チウン</span><span>最終更新 2026年11月20日</span><span>企画・編集 ファン・チウン ／ 実装 Claude ／ 原稿の推敲 agy</span><span>GitHub Pages で発行</span><span>連絡先 <a href="mailto:facti301@gmail.com">facti301@gmail.com</a></span>
-</div>
+
+<footer class="colophon frame">
+<span>発行 ファン・チウン</span>
+<span>最終更新 <time data-live="site.updated_at" datetime="2026-12-16">2026年12月16日</time></span>
+<span>企画・編集 ファン・チウン ／ 実装 Claude ／ 原稿の推敲 Antigravity</span>
+<span>GitHub Pagesで発行</span>
+<span>連絡先 <a href="mailto:facti301@gmail.com">facti301@gmail.com</a></span>
 </footer>
 </body>
 </html>

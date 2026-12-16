@@ -3,14 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://mrhwang-dev.github.io/hwangchiwoong/column.html">
 <link rel="alternate" hreflang="ko" href="https://mrhwang-dev.github.io/hwangchiwoong/column.html">
 <link rel="alternate" hreflang="en" href="https://mrhwang-dev.github.io/hwangchiwoong/en/column.html">
 <link rel="alternate" hreflang="ja" href="https://mrhwang-dev.github.io/hwangchiwoong/ja/column.html">
 <link rel="alternate" hreflang="x-default" href="https://mrhwang-dev.github.io/hwangchiwoong/column.html">
-<link rel="canonical" href="https://mrhwang-dev.github.io/hwangchiwoong/column.html">
-<link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="황치웅">
 <meta property="og:title" content="코드를 읽지 못하는 편집자의 작업 규칙 — 황치웅">
@@ -20,68 +17,109 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <title>코드를 읽지 못하는 편집자의 작업 규칙 — 황치웅</title>
 <meta name="description" content="코드를 읽지 못하는 황치웅이 AI와 일하며 지키는 규칙 네 가지.">
+<meta name="theme-color" content="#0E0E0E">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" href="fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/ChosunilboNM.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
-<div class="page">
-<div class="wrap">
 
-<header class="topbar">
-<a class="logo" href="index.html">황치웅</a>
-<nav class="nav topnav" aria-label="주요 메뉴">
-<a href="index.html">1면</a>
+<header class="top frame">
+<a class="mark" href="index.html">황치웅</a>
+<nav class="toc toc-plain" aria-label="주요 메뉴">
+<a href="index.html">처음</a>
 <a href="hub.html">대학언론 허브</a>
+<a href="works.html">작업물</a>
 <a href="network.html">대언넷 홈페이지</a>
 <a href="column.html" aria-current="page">칼럼</a>
-<span class="langs w5"><a href="column.html" lang="ko" hreflang="ko" aria-current="page">한국어</a> · <a href="en/column.html" lang="en" hreflang="en">English</a> · <a href="ja/column.html" lang="ja" hreflang="ja">日本語</a></span>
+</nav>
+<nav class="langs" aria-label="언어">
+<a href="column.html" lang="ko" hreflang="ko" aria-current="page">한국어</a>
+<a href="en/column.html" lang="en" hreflang="en">English</a>
+<a href="ja/column.html" lang="ja" hreflang="ja">日本語</a>
 </nav>
 </header>
 
-<main id="main" class="cols pt3">
+<main id="main">
 
-<div class="s12 mw920">
-<p class="kicker-l">칼럼 · AI와 일하는 방식</p>
-<h1 class="hl h1-art">코드를 읽지 못하는 편집자의 작업 규칙</h1>
-<p class="byline">글 황치웅 · 초안 Claude · 2026년 11월 20일</p>
+<article class="col">
+<header class="art-hero frame">
+<div class="g12">
+<h1 class="h-mega"><span class="nw">코드를 읽지 못하는</span> <span class="nw">편집자의 작업 규칙</span></h1>
+</div>
+<div class="art-under g12">
+<ul class="meta">
+<li>칼럼</li>
+<li>AI와 일하는 방식</li>
+</ul>
+<p class="byline col-byline"><span>글 <b>황치웅</b></span> <span>초안 <b>Claude</b></span> <span>2026년 11월 20일</span></p>
+</div>
+</header>
+
+<div class="frame">
+<div class="g12">
+<p class="col-open">나는 코드를 읽지 못한다. AI가 짠 결과가 맞는지 코드만 봐서는 알 수 없다. 그래서 학보사에서 배운 방식대로 일한다. 기사를 내기 전에 사실을 확인하듯, 화면을 내기 전에 직접 써 본다.</p>
 </div>
 
-<article class="s8 body art">
-<p>나는 코드를 읽지 못한다. AI가 짠 결과가 맞는지 코드만 봐서는 알 수 없다. 그래서 학보사에서 배운 방식대로 일한다. 기사를 내기 전에 사실을 확인하듯, 화면을 내기 전에 직접 써 본다.</p>
-<p><strong>첫째, 일을 나눠 맡기고 기준은 내가 정한다.</strong> 구현은 Claude가, 문장 다듬기는 agy(Antigravity)가 맡는다. 둘은 같은 저장소에서 일하지만 손댈 수 있는 파일이 다르다. agy는 원고 파일만 고치고 숫자와 날짜는 바꾸지 못한다. 이 규칙을 저장소 안내 문서에 적어 뒀다.</p>
-<p><strong>둘째, 모르면 비워 두게 한다.</strong> AI는 빈칸을 그럴듯한 문장으로 채우려 한다. 내 경험이 들어갈 자리는 대괄호로 비워 두게 하고, 애매한 수정은 추측하지 말고 '보류'로 남기게 한다.</p>
-<p><strong>셋째, 결과는 내가 눌러 본다.</strong> 이 포트폴리오에 처음 실었던 한국대학신문 기사 링크를 눌러 보니 없는 기사라고 떴다. 같은 사건을 다룬 한국일보 기사로 바꿨다.</p>
-<p><strong>넷째, 틀리면 긋고 남긴다.</strong> 자동 검사가 이틀 새 248번 돌아 한 달 치 사용량이 바닥난 일도, 데이터베이스 요금이 33달러 더 나온 일도 <a href="hub.html#corrections">기사 끝 정정란</a>에 그대로 있다.</p>
-<p>이 글도 같은 방식으로 썼다. 초안은 Claude가 쓰고, 고칠 곳은 내가 정했다.</p>
+<section class="rule g12" aria-labelledby="rule-1">
+<h2 id="rule-1" class="rule-h"><span class="r-no">첫째,</span> <span class="r-claim">일을 나눠 맡기고 기준은 내가 정한다.</span></h2>
+<p class="r-body">구현은 Claude가, 문장 다듬기는 Antigravity가 맡는다. 둘은 같은 저장소에서 일하지만 손댈 수 있는 파일이 다르다. Antigravity는 원고 파일만 고치고 숫자와 날짜는 바꾸지 못한다. 이 규칙을 저장소 안내 문서에 적어 뒀다.</p>
+</section>
+
+<section class="rule g12" aria-labelledby="rule-2">
+<h2 id="rule-2" class="rule-h"><span class="r-no">둘째,</span> <span class="r-claim">모르면 비워 두게 한다.</span></h2>
+<p class="r-body">AI는 빈칸을 그럴듯한 문장으로 채우려 한다. 내 경험이 들어갈 자리는 대괄호로 비워 두게 하고, 애매한 수정은 추측하지 말고 '보류'로 남기게 한다.</p>
+</section>
+
+<section class="rule g12" aria-labelledby="rule-3">
+<h2 id="rule-3" class="rule-h"><span class="r-no">셋째,</span> <span class="r-claim">결과는 내가 눌러 본다.</span></h2>
+<p class="r-body">이 포트폴리오에 처음 실었던 한국대학신문 기사 링크를 눌러 보니 없는 기사라고 떴다. 같은 사건을 다룬 한국일보 기사로 바꿨다.</p>
+</section>
+
+<section class="rule g12" aria-labelledby="rule-4">
+<h2 id="rule-4" class="rule-h"><span class="r-no">넷째,</span> <span class="r-claim">틀리면 긋고 남긴다.</span></h2>
+<p class="r-body">자동 검사가 이틀 새 248번 돌아 한 달 치 사용량이 바닥난 일도, 데이터베이스 요금이 33달러 더 나온 일도 <a href="hub.html#corrections">기사 끝 정정란</a>에 그대로 있다.</p>
+</section>
+
+<div class="g12">
+<p class="col-close">이 글도 같은 방식으로 썼다. <strong>초안은 Claude가 쓰고, 고칠 곳은 내가 정했다.</strong></p>
+</div>
+</div>
+
+<section class="sub frame" aria-labelledby="col-credit-h">
+<div class="sub-head g12">
+<h2 id="col-credit-h" class="sub-h">크레딧</h2>
+</div>
+<dl class="credits">
+<div><dt>글쓴이</dt><dd>황치웅</dd></div>
+<div><dt>초안 작성</dt><dd>Claude</dd></div>
+</dl>
+</section>
 </article>
 
-<aside class="s4 side">
-<div class="rule-box">
-<p class="label">크레딧</p>
-<dl class="credits">
-<dt class="b7">글쓴이</dt><dd class="m0">황치웅</dd>
-<dt class="b7">초안 작성</dt><dd class="m0">Claude (AI)</dd>
-</dl>
+<nav class="endnav frame" aria-label="다른 페이지">
+<div class="g12">
+<a class="go go-back" href="index.html"><span>처음으로</span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 16h22M18 8l8 8-8 8"/></svg></a>
+<a class="go" href="hub.html"><span>작업물 1 — 대학언론 허브</span><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 16h22M18 8l8 8-8 8"/></svg></a>
 </div>
-</aside>
-
-<nav class="s12 endnav" aria-label="다른 기사">
-<a class="tap" href="network.html">이전 기사 — 대언넷 홈페이지</a>
-<a class="tap" href="index.html">1면으로</a>
 </nav>
 
 </main>
-</div>
-</div>
-<footer class="wrap colophon">
-<div class="colophon-rule">
-<span>발행 황치웅</span><span>최종 갱신 2026년 11월 20일</span><span>기획·편집 황치웅 · 구현 Claude · 원고 다듬기 agy</span><span>GitHub Pages에서 발행</span><span>연락 <a href="mailto:facti301@gmail.com">facti301@gmail.com</a></span>
-</div>
+
+<footer class="colophon frame">
+<span>발행 황치웅</span>
+<span>최종 갱신 <time data-live="site.updated_at" datetime="2026-12-16">2026년 12월 16일</time></span>
+<span>기획·편집 황치웅 · 구현 Claude · 원고 다듬기 Antigravity</span>
+<span>GitHub Pages에서 발행</span>
+<span>연락 <a href="mailto:facti301@gmail.com">facti301@gmail.com</a></span>
 </footer>
 </body>
 </html>

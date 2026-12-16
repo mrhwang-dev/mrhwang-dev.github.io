@@ -1,0 +1,17 @@
+{
+  "name": "mrhwang-portfolio-tools",
+  "private": true,
+  "description": "포트폴리오 자동 갱신 장치(tools/live). 사이트는 정적 HTML이라 빌드가 없고, 갈무리에만 playwright-core를 쓴다.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "live:fetch": "node tools/live/fetch.mjs",
+    "live:capture": "node tools/live/capture.mjs",
+    "live:bake": "node tools/live/bake.mjs",
+    "live:test": "node --test tools/live/test.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.65.0"
+  }
+}

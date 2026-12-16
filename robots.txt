@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /_%EC%8B%9C%EC%95%88/
+Disallow: /_src/
+Disallow: /tools/
+Disallow: /data/
 Sitemap: https://mrhwang-dev.github.io/sitemap.xml

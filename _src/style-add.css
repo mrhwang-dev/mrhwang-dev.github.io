@@ -1,0 +1,18 @@
+/* 시안 D 원본(_src/style.css)에 덧붙이는 언어별 규칙. 원본은 tools/port_d.py가 다시 가져와도 이 파일은 남는다.
+   빌드(python3 _src/build_i18n.py)가 style.css·style-ja.css 끝에 붙인다. 확인: node tools/check_site.mjs */
+
+/* 1면 이름: 한국어 '황치웅'(3자)에 맞춘 크기라 영어 'Chiwoong Hwang'은 낱말 중간에서 끊긴다.
+   낱말은 끊지 않고, 'Chiwoong'이 칸(5열)에 들어가는 크기로 줄인다. */
+html:lang(en) .name {
+  overflow-wrap: normal;
+  font-size: clamp(48px, 7.4vw, 124px);
+}
+@media (max-width: 760px) {
+  html:lang(en) .name { font-size: clamp(44px, 15vw, 72px); }
+}
+
+/* 1면 위 목차: 좁은 휴대폰(390px 미만)에서 4칸이면 영어 'Corrections'가 옆 칸 'Column'까지 넘친다.
+   영어만 3칸으로 나눠 낱말이 칸 안에 들어가게 한다. */
+@media (max-width: 389px) {
+  html:lang(en) .toc:not(.toc-plain) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
