@@ -1,4 +1,4 @@
-# 포트폴리오 자동 갱신: 허브·대언넷의 공개 페이지에서 수치를 읽고(매시), 화면을 갈무리해(하루 한 번)
+# 포트폴리오 자동 갱신: 허브·대언넷의 공개 페이지에서 수치를 읽고(30분마다), 화면을 갈무리해(하루 한 번)
 # HTML의 data-live 자리에 채운 뒤 공개할 파일(hwangchiwoong/, 루트 index·404·robots·sitemap)만 GitHub Pages에 배포한다. 저장소에 커밋하지 않는다.
 # 구조와 절차: tools/live/README.md. 키 규칙: _시안/_자료/LIVE-CONTRACT.md.
 #
@@ -9,8 +9,9 @@ name: live-update
 
 on:
   schedule:
-    # 매시 23분(UTC). 정각은 GitHub가 붐벼 늦어지거나 빠질 수 있다. 갈무리는 plan.mjs가 하루 한 번(06시 KST 이후 첫 실행)으로 나눈다.
-    - cron: '23 * * * *'
+    # 매시 17분과 47분(UTC). GitHub 예약 실행은 늦어지거나 빠질 때가 있어(정각은 더 붐빈다) 30분 간격 두 번으로 둔다.
+    # 바뀐 것이 없으면 배포하지 않는다. 갈무리는 plan.mjs가 하루 한 번(06시 KST 이후 첫 실행)으로 나눈다.
+    - cron: '17,47 * * * *'
   push:
     branches: [main]
   workflow_dispatch:

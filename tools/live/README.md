@@ -5,7 +5,7 @@
 ## 구조
 
 ```
-매시 23분(UTC) · main 푸시 · 수동 실행
+매시 17분·47분(UTC) · main 푸시 · 수동 실행
   guard   Pages Source가 'GitHub Actions'인지 확인(아니면 경고만 남기고 끝)
   build   시험 → 사이트 묶기(_site) → plan → fetch → (하루 한 번) capture → bake → 바뀐 것이 있는지
   deploy  바뀐 것이 있을 때만 actions/deploy-pages로 배포
