@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
 <title>공유 이미지 틀 (1200×630)</title>
-<!-- 공유 이미지(og:image) 틀. 사이트 쪽이 아니다. og/shoot.mjs가 언어마다 한 장씩 찍는다.
-     주소 끝 #ko · #en · #ja 로 언어를 고른다. 일본어 글꼴(Pretendard JP)은 shoot.mjs가 넣는다. -->
+<!-- 공유 이미지(og:image) 틀. 사이트 쪽이 아니다. og/shoot.mjs가 쪽·언어마다 한 장씩 찍는다.
+     첫 화면은 이름 카드(#ko · #en · #ja), 나머지 쪽은 제목 카드(#page)다. 제목 카드의 글은 shoot.mjs가
+     세 언어로 빌드된 쪽의 <title>에서 가져와 채운다. 일본어 글꼴(Pretendard JP)도 shoot.mjs가 넣는다. -->
 <style>
 @font-face {
   font-family: 'Pretendard';
@@ -37,6 +38,8 @@ body {
 .card[lang="ko"] { display: flex; }
 body:has(.card:target) .card { display: none; }
 body:has(.card:target) .card:target { display: flex; }
+/* 제목 카드는 #page로 고를 때만 */
+#page:not(:target) { display: none; }
 /* 이름: 칸을 채우는 오렌지 글자(사이트 첫 화면의 큰 숫자와 같은 자리) */
 .name {
   margin: 0 0 28px -0.04em;
@@ -60,6 +63,29 @@ body:has(.card:target) .card:target { display: flex; }
 }
 .card[lang="ja"] { font-family: 'Pretendard JP', 'Pretendard', sans-serif; }
 .card[lang="ja"] .name { letter-spacing: -0.06em; }
+/* 제목 카드: 이름 카드와 같은 짜임(큰 오렌지 글 · 괘선 · 아랫줄)에 이름 대신 쪽 제목.
+   글자 크기는 shoot.mjs가 세 줄·남은 높이 안에서 가장 크게 맞춘다 */
+.headline {
+  margin: 0 0 36px -0.03em;
+  font-size: 120px;
+  font-weight: 860;
+  line-height: 1.06;
+  letter-spacing: -0.04em;
+  color: #FF5A1F;
+  text-wrap: balance;
+}
+.card[lang="ja"] .headline { word-break: auto-phrase; letter-spacing: -0.05em; }
+.foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 32px;
+  padding-top: 20px;
+  border-top: 1px solid #F1EFEA;
+  white-space: nowrap;
+}
+.who { font-size: 44px; font-weight: 640; letter-spacing: -0.02em; }
+.site { font-size: 30px; font-weight: 280; color: #A8A6A0; }
 </style>
 </head>
 <body>
@@ -74,6 +100,10 @@ body:has(.card:target) .card:target { display: flex; }
 <section class="card" id="ja" lang="ja">
 <p class="name">ファン・チウン</p>
 <p class="role">ウェブサービス・コンテンツの企画・運営</p>
+</section>
+<section class="card" id="page" lang="ko">
+<p class="headline">쪽 제목</p>
+<div class="foot"><span class="who">황치웅</span><span class="site">mrhwang-dev.github.io</span></div>
 </section>
 </body>
 </html>

@@ -10,9 +10,10 @@
   - style.css → _src/style.css (손대지 않은 원본. 언어별 덧붙임은 _src/style-add.css, 합치는 일은 빌드)
   - img/, fonts/ → hwangchiwoong/img/, hwangchiwoong/fonts/ (덮어씀)
   - 404.html → 저장소 루트 404.html (시안에 있을 때만)
-  - og/og-{ko,en,ja}.png → hwangchiwoong/img/og-{ko,en,ja}.png (공유 이미지. 빌드가 og:image로 건다)
+  - og/card-<언어>-<쪽>.png → hwangchiwoong/img/ (쪽마다 다른 공유 이미지. 빌드가 og:image로 건다. og/shoot.mjs가 찍는다)
+  - icon/favicon.ico → 저장소 루트 favicon.ico (주소창에 /favicon.ico를 바로 찾는 곳용. icon/render.mjs가 찍는다)
   - 다섯 쪽이 모두 D로 바뀌었으면, 어디에서도 쓰지 않는 사진·글꼴을 hwangchiwoong/에서 지운다
-옮기지 않는 것: README.md, check.mjs, shots/, manuscript_check.py, og/og.html·og/shoot.mjs 등 위 목록에 없는 모든 파일.
+옮기지 않는 것: README.md, check.mjs, shots/, manuscript_check.py, og/og.html·og/shoot.mjs, icon/의 SVG 원본과 스크립트 등 위 목록에 없는 모든 파일.
 가져온 뒤에는 python3 _src/build_i18n.py 로 세 언어를 만든다.
 """
 import argparse, os, re
@@ -25,7 +26,9 @@ ABS = 'https://mrhwang-dev.github.io/hwangchiwoong/'
 IMG_EXT = ('.png', '.jpg', '.jpeg', '.webp', '.avif', '.gif', '.svg', '.ico')
 FONT_EXT = ('.woff2', '.woff', '.ttf', '.otf')
 # 빌드가 만들거나 빌드가 head에 넣는 파일: 쪽 원본에 이름이 없어도 지우지 않는다
-KEEP = {'img/og-ko.png', 'img/og-en.png', 'img/og-ja.png', 'fonts/PretendardJP-subset.woff2'}
+# (공유 이미지 card-*.png는 main()이 og/에 있는 것으로 더한다)
+KEEP = {'fonts/PretendardJP-subset.woff2'}
+CARD = re.compile(r'card-(ko|en|ja)-[a-z]+\.png$')
 
 
 def relativize(s):
@@ -120,10 +123,13 @@ def main():
     copy_dir(os.path.join(src, 'fonts'), os.path.join(SITE, 'fonts'), FONT_EXT, a.dry_run, log)
     if os.path.exists(os.path.join(src, '404.html')):
         write_if_changed(os.path.join(ROOT, '404.html'), open(os.path.join(src, '404.html'), 'rb').read(), a.dry_run, log)
-    for code in ('ko', 'en', 'ja'):
-        og = os.path.join(src, 'og', f'og-{code}.png')
-        if os.path.exists(og):
-            write_if_changed(os.path.join(SITE, 'img', f'og-{code}.png'), open(og, 'rb').read(), a.dry_run, log)
+    og_dir = os.path.join(src, 'og')
+    cards = sorted(n for n in os.listdir(og_dir) if CARD.match(n)) if os.path.isdir(og_dir) else []
+    for name in cards:
+        write_if_changed(os.path.join(SITE, 'img', name), open(os.path.join(og_dir, name), 'rb').read(), a.dry_run, log)
+    ico = os.path.join(src, 'icon', 'favicon.ico')
+    if os.path.exists(ico):
+        write_if_changed(os.path.join(ROOT, 'favicon.ico'), open(ico, 'rb').read(), a.dry_run, log)
 
     # 다섯 쪽이 모두 D일 때만 정리한다(아직 옛 network·column이 옛 사진·글꼴을 쓰는 동안은 지우지 않는다)
     pruned = []
@@ -135,7 +141,7 @@ def main():
                 texts.append(open(extra, encoding='utf-8').read())
         root404 = open(os.path.join(ROOT, '404.html'), encoding='utf-8').read().replace('/hwangchiwoong/', '')
         texts.append(root404)
-        refs = referenced(texts) | KEEP
+        refs = referenced(texts) | KEEP | {f'img/{n}' for n in cards}
         for sub in ('img', 'fonts'):
             d = os.path.join(SITE, sub)
             for name in sorted(os.listdir(d)):

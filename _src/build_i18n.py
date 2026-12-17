@@ -149,7 +149,7 @@ def head_tags(s, code, page):
              meta('og:title', t.group(2).strip(), tpl and tpl.group(1)),
              meta('og:description', d_val.group(1) if d_val else '', d_tpl and d_tpl.group(1)),
              f'<meta property="og:url" content="{url}">',
-             f'<meta property="og:image" content="{BASE}img/og-{code}.png">',
+             f'<meta property="og:image" content="{BASE}img/card-{code}-{page[:-5]}.png">',  # 쪽마다 다른 카드(_시안/D-poster/og/shoot.mjs)
              '<meta property="og:image:width" content="1200">',
              '<meta property="og:image:height" content="630">',
              f'<meta property="og:locale" content="{LOCALE[code]}">']

@@ -37,7 +37,8 @@
 | `network.html` (새 파일) | 작업물 3 대언넷 홈페이지 개편 기사. 원고 `net.*` id 13개 전부 |
 | `column.html` (새 파일) | 칼럼 「코드를 읽지 못하는 편집자의 작업 규칙」. 원고 `col.*` id 4개 전부 |
 | `404.html` (새 파일) | '없는 페이지입니다'. 저장소 루트 `404.html`로 옮길 파일이라 경로는 모두 `/hwangchiwoong/…` 절대 경로 |
-| `og/` (새 폴더) | 공유 이미지 틀 `og.html`, 찍는 스크립트 `shoot.mjs`, 결과 `og-ko.png`·`og-en.png`·`og-ja.png`(1200×630) |
+| `og/` (새 폴더) | 공유 이미지 틀 `og.html`, 찍는 스크립트 `shoot.mjs`, 결과 `card-<언어>-<쪽>.png` 15장(1200×630) |
+| `icon/` (12-17) | 파비콘 원본 `icon.svg`·`icon-full.svg`(`make_svg.py`), PNG·ICO를 찍는 `render.mjs`, 결과 `favicon.ico`(저장소 루트로 감) |
 | `check.mjs` (새 파일) | 보조 확인 도구(스크롤 뒤 찍기, 중간 폭, 인쇄 PDF, 404). 사이트 파일이 아닙니다 |
 | `index.html`, `hub.html`, `works.html` | 라이브 주소로 나가던 링크를 상대 경로로, 언어 링크를 `en/<쪽>`·`ja/<쪽>`으로, 첫 화면 밖 사진에 `loading="lazy"` |
 | `works.html` | CPC 기사 끝에 작업물 3으로 가는 행 링크를 넣고 끝 이동을 '칼럼 — AI와 일하는 방식'으로 바꿈 |
@@ -101,9 +102,15 @@ hub와 같은 문법입니다. 머리(제목·꼬리표·덱·바이라인) → 
 ### 공유 이미지(og)
 
 - `og/og.html`은 1200×630 틀입니다. 바탕 `#0E0E0E`에 이름을 오렌지 880 굵기로 칸 폭에 맞춰 크게, 글자색 1px 괘선 아래 한 줄 소개를 280 굵기로 놓았습니다. 글은 이름과 한 줄 소개뿐이고 `_src/build_i18n.py`의 `PERSON`과 같습니다.
-- `node _시안/D-poster/og/shoot.mjs`가 `og-ko.png`, `og-en.png`, `og-ja.png`를 찍습니다. 이름은 칸 폭(1056px)을 채우도록 키우거나 줄이고(최대 360px) 소개는 넘칠 때만 줄입니다. 문구는 HTML에 있고 스크립트는 보일 언어만 고릅니다(`#ko`·`#en`·`#ja`).
+- `node _시안/D-poster/og/shoot.mjs`가 쪽·언어마다 `card-<언어>-<쪽>.png`를 찍습니다(12-17부터 15장). 첫 화면(`index`)은 위의 이름 카드이고, 이름은 칸 폭(1056px)을 채우도록 키우거나 줄이고(최대 360px) 소개는 넘칠 때만 줄입니다(`#ko`·`#en`·`#ja`).
+- 나머지 쪽은 제목 카드(`#page`)입니다. 같은 짜임에 이름 대신 쪽 제목을 오렌지로 크게 놓고, 괘선 아래에 이름과 주소를 둡니다. 제목은 세 언어로 빌드된 쪽의 `<title>`에서 이름을 뗀 글이라, 쪽 제목을 바꾸면 빌드 → `shoot.mjs` → `tools/port_d.py` → 빌드 순서로 다시 돌립니다. 글자 크기는 세 줄·남은 높이 안에서 가장 크게(56~220px) 맞춥니다.
 - 일본어는 Pretendard JP v1.3.9(SIL OFL 1.1)로 씁니다. 시스템에 Noto Sans CJK JP가 있지만 Pretendard와 글자 모양을 맞추려고 따로 받았습니다. 글꼴 파일은 사이트와 저장소에 넣지 않고 `/tmp/pretendard-jp/`에 둡니다. 없으면 스크립트가 jsDelivr에서 받습니다.
-- 사이트에 걸 때는 `og/og-*.png`를 `img/og-*.png`로 옮깁니다(`share_tags`가 가리키는 자리).
+- `tools/port_d.py`가 `og/card-*.png`를 사이트 `img/`로 옮기고, 빌드(`_src/build_i18n.py`)가 쪽마다 자기 카드를 `og:image`로 겁니다.
+
+### 파비콘(12-17)
+
+- 검은 바탕(`--ink`)에 오렌지(`--signal`) '황' 한 글자. 글자는 사이트 글꼴을 880 굵기로 고정해 윤곽선으로 옮겼습니다(`icon/make_svg.py`, 글꼴 venv `/tmp/portfolio-fontvenv`).
+- `node _시안/D-poster/icon/render.mjs`가 `img/icon.svg`(탭), `img/icon-96.png`(SVG를 못 쓰는 곳·검색 결과), `img/icon-180.png`(홈 화면, 꽉 찬 정사각형), `icon/favicon.ico`(16·32·48)를 만듭니다.
 
 ### 지연 로딩
 
@@ -268,4 +275,4 @@ agy 문구 다듬기를 거친 문구입니다(2차·3차 표). 모두 HTML 텍�
 
 - `node _시안/_tools/shot.mjs _시안/D-poster index,hub,works,network,column`: `shots/{index,hub,works,network,column}-{desktop,mobile}.png`. index·works는 lazy 사진 일부가 빈 칸으로 찍힙니다('지연 로딩' 참고).
 - `node _시안/D-poster/check.mjs`: 404 두 장 `shots/404-desktop.png`, `shots/404-mobile.png`와 인쇄 쪽 모음 `shots/print-{index,hub,works,network,column,404}.png`만 저장소에 남깁니다. 스크롤 뒤 찍은 전체 화면과 중간 폭 화면, PDF는 `/tmp/d-poster-check/`에 둡니다.
-- 공유 이미지: `og/og-ko.png`, `og/og-en.png`, `og/og-ja.png`.
+- 공유 이미지: `og/card-<언어>-<쪽>.png` 15장.
