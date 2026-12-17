@@ -302,6 +302,7 @@
 <ul class="meta">
 <li>メール</li>
 <li>LinkedIn</li>
+<li>支援</li>
 </ul>
 <div class="head">
 <h2 id="contact-h" class="h-l">連絡先</h2>
@@ -309,6 +310,14 @@
 </div>
 <p class="mail"><a href="mailto:facti301@gmail.com">facti301@gmail.com</a></p>
 <p class="linkedin"><a href="https://www.linkedin.com/in/chiwoong-h-a4b833171/">LinkedIn</a></p>
+<div class="support" role="group" aria-labelledby="support-h">
+<h3 id="support-h" class="support-h">支援</h3>
+<p class="account"><span class="acc-bank">ハナ銀行</span> <span class="acc-no">298-911012-16207</span> <span class="acc-name">口座名義：ファン・チウン</span></p>
+<div class="pay">
+<button type="button" class="pay-btn pay-copy" data-copy="29891101216207">口座番号をコピー</button>
+</div>
+<p class="pay-status" role="status" data-done="口座番号をコピーしました。" data-fail="コピーできませんでした。番号を選択してコピーしてください。"></p>
+</div>
 </section>
 
 </main>
@@ -320,5 +329,29 @@
 <span>GitHub Pagesで発行</span>
 <span>連絡先 <a href="mailto:facti301@gmail.com">facti301@gmail.com</a></span>
 </footer>
+<script>
+(() => {
+  const status = document.querySelector('.pay-status');
+  if (!status) return;
+  const fallback = text => {
+    const t = document.createElement('textarea');
+    t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.append(t); t.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    t.remove();
+    return ok;
+  };
+  const copy = text => navigator.clipboard && window.isSecureContext
+    ? navigator.clipboard.writeText(text).then(() => true, () => fallback(text))
+    : Promise.resolve(fallback(text));
+  document.querySelectorAll('[data-copy]').forEach(el => el.addEventListener('click', () => {
+    copy(el.dataset.copy).then(ok => {
+      status.textContent = '';
+      requestAnimationFrame(() => { status.textContent = ok ? (el.dataset.done || status.dataset.done) : status.dataset.fail; });
+    });
+  }));
+})();
+</script>
 </body>
 </html>

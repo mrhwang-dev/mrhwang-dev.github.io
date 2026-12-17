@@ -302,6 +302,7 @@
 <ul class="meta">
 <li>메일</li>
 <li>LinkedIn</li>
+<li>후원</li>
 </ul>
 <div class="head">
 <h2 id="contact-h" class="h-l">연락</h2>
@@ -309,6 +310,21 @@
 </div>
 <p class="mail"><a href="mailto:facti301@gmail.com">facti301@gmail.com</a></p>
 <p class="linkedin"><a href="https://www.linkedin.com/in/chiwoong-h-a4b833171/">LinkedIn</a></p>
+<div class="support" role="group" aria-labelledby="support-h">
+<h3 id="support-h" class="support-h">후원</h3>
+<p class="account"><span class="acc-bank">하나은행</span> <span class="acc-no">298-911012-16207</span> <span class="acc-name">예금주 황치웅</span></p>
+<div class="pay">
+<button type="button" class="pay-btn pay-copy" data-copy="29891101216207">계좌번호 복사</button>
+<a class="pay-btn pay-app" data-only="ko" href="supertoss://send?bank=%ED%95%98%EB%82%98&amp;accountNo=29891101216207&amp;origin=linkgen" data-copy="29891101216207" data-done="계좌번호를 복사했습니다. 토스에 자동으로 입력되지 않으면 붙여 넣어 주세요.">토스로 보내기</a>
+<a class="pay-btn pay-app" data-only="ko" href="kakaopay://money/to/bank?bank_code=081&amp;bank_account_number=29891101216207" data-copy="29891101216207" data-done="계좌번호를 복사했습니다. 카카오페이에 자동으로 입력되지 않으면 붙여 넣어 주세요.">카카오페이로 보내기</a>
+<a class="pay-btn pay-app" data-only="ko" href="kakaobank://" data-copy="29891101216207" data-done="계좌번호를 복사했습니다. 카카오뱅크에서 이체할 때 붙여 넣어 주세요.">카카오뱅크 열기</a>
+</div>
+<p class="pay-status" role="status" data-done="계좌번호를 복사했습니다." data-fail="복사하지 못했습니다. 번호를 직접 복사해 주세요."></p>
+<figure class="pay-qr" data-only="ko">
+<img src="img/toss-qr.svg" alt="토스 송금 QR 코드" width="148" height="148" loading="lazy" decoding="async">
+<figcaption>휴대폰 카메라로 비추면 토스 송금 화면이 열립니다.</figcaption>
+</figure>
+</div>
 </section>
 
 </main>
@@ -320,5 +336,29 @@
 <span>GitHub Pages에서 발행</span>
 <span>연락 <a href="mailto:facti301@gmail.com">facti301@gmail.com</a></span>
 </footer>
+<script>
+(() => {
+  const status = document.querySelector('.pay-status');
+  if (!status) return;
+  const fallback = text => {
+    const t = document.createElement('textarea');
+    t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.append(t); t.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    t.remove();
+    return ok;
+  };
+  const copy = text => navigator.clipboard && window.isSecureContext
+    ? navigator.clipboard.writeText(text).then(() => true, () => fallback(text))
+    : Promise.resolve(fallback(text));
+  document.querySelectorAll('[data-copy]').forEach(el => el.addEventListener('click', () => {
+    copy(el.dataset.copy).then(ok => {
+      status.textContent = '';
+      requestAnimationFrame(() => { status.textContent = ok ? (el.dataset.done || status.dataset.done) : status.dataset.fail; });
+    });
+  }));
+})();
+</script>
 </body>
 </html>

@@ -647,6 +647,14 @@ T = [
  r'''この文章も同じやり方で書いた。<strong>草稿はClaudeが書き、直すところは私が決めた。</strong>'''),
 ("글쓴이", "Writer", "筆者"),
 ("초안 작성", "First draft", "草稿"),
+# ───────────── 1면 연락: 후원 ─────────────
+# 송금 앱 버튼·토스 QR과 그 알림은 한국어 쪽에만 싣는다(data-only="ko", 빌드가 뺀다). 문구는 Antigravity 확정(12-17).
+("후원", "Support", "支援"),
+("하나은행", "Hana Bank", "ハナ銀行"),
+("예금주 황치웅", "Account holder: Chiwoong Hwang", "口座名義：ファン・チウン"),
+("계좌번호 복사", "Copy account number", "口座番号をコピー"),
+("계좌번호를 복사했습니다.", "Account number copied.", "口座番号をコピーしました。"),
+("복사하지 못했습니다. 번호를 직접 복사해 주세요.", "Couldn't copy. Select the number to copy it.", "コピーできませんでした。番号を選択してコピーしてください。"),
 ]
 
 _dups = [k for i, (k, _, _) in enumerate(T) if k in [r[0] for r in T[:i]]]

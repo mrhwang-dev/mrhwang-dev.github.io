@@ -107,6 +107,14 @@ hub와 같은 문법입니다. 머리(제목·꼬리표·덱·바이라인) → 
 - 일본어는 Pretendard JP v1.3.9(SIL OFL 1.1)로 씁니다. 시스템에 Noto Sans CJK JP가 있지만 Pretendard와 글자 모양을 맞추려고 따로 받았습니다. 글꼴 파일은 사이트와 저장소에 넣지 않고 `/tmp/pretendard-jp/`에 둡니다. 없으면 스크립트가 jsDelivr에서 받습니다.
 - `tools/port_d.py`가 `og/card-*.png`를 사이트 `img/`로 옮기고, 빌드(`_src/build_i18n.py`)가 쪽마다 자기 카드를 `og:image`로 겁니다.
 
+### 후원(12-17)
+
+- 첫 화면 '12 연락' 영역 안, LinkedIn 아래. 하나은행 계좌와 '계좌번호 복사' 버튼은 세 언어 모두에 있다.
+- 한국어 쪽에만(`data-only="ko"`, 빌드가 영어·일본어 쪽에서 뺀다): 토스(계좌가 채워진 송금 화면), 카카오페이(계좌가 채워진 송금 화면), 카카오뱅크(앱만 엶), PC용 토스 QR. 소유자 결정: 은행 앱은 확인된 것만, 해외 쪽은 계좌와 복사만.
+- 근거: 토스 `supertoss://send?bank=하나&accountNo=…`는 공개 규격이 아니고 다른 프로젝트들의 실기기 확인 형식이다(은행 표기 '하나'). 카카오페이 `kakaopay://money/to/bank?bank_code=081&bank_account_number=…`는 카카오페이 계좌송금 앱링크 문서(알림톡용, v1.0). 카카오뱅크 `kakaobank://`는 토스페이먼츠 웹뷰 가이드의 앱스킴 목록. 실제 휴대폰에서 눌러 본 확인은 아직 없다.
+- 앱 버튼은 손가락 기기에서만, QR은 마우스 기기에서만 보인다(`@media (hover: hover) and (pointer: fine)`). 버튼을 누르면 번호를 먼저 복사하고 앱은 그대로 열린다(첫 화면 끝 인라인 스크립트, 한글 없음).
+- QR은 `pay/make_qr.py`(segno)로 만든다. 담는 주소는 토스 버튼 href와 같아야 한다.
+
 ### 파비콘(12-17)
 
 - 검은 바탕(`--ink`)에 오렌지(`--signal`) '황' 한 글자. 글자는 사이트 글꼴을 880 굵기로 고정해 윤곽선으로 옮겼습니다(`icon/make_svg.py`, 글꼴 venv `/tmp/portfolio-fontvenv`).

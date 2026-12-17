@@ -180,6 +180,15 @@ def check_source(s, page):
             raise SystemExit(f'{page}: 원본에 {bad}가 이미 있습니다. 빌드가 넣으므로 원본에서 빼십시오')
 
 
+KO_ONLY = re.compile(r'<([a-z][a-z0-9]*)\b[^>]*\sdata-only="ko"[^>]*>.*?</\1>\n?', re.S)
+
+
+def drop_ko_only(s):
+    """data-only="ko"가 붙은 요소(예: 한국 송금 앱 버튼, 토스 QR)를 영어·일본어 쪽에서 통째로 뺀다.
+    같은 태그가 안에 겹쳐 들어가지 않는 요소에만 붙인다(짧은 정규식으로 닫는 태그를 찾기 때문)."""
+    return KO_ONLY.sub('', s)
+
+
 def build(page, src, used):
     check_source(src, page)
     base = re.sub(r'<!--.*?-->\n?', '', src, flags=re.S)   # 시안 작업용 주석은 싣지 않는다
@@ -188,6 +197,7 @@ def build(page, src, used):
     for code in LANGS:
         s = base
         if code != 'ko':
+            s = drop_ko_only(s)
             s = translate(s, EN if code == 'en' else JA, used[code])
             s = s.replace('<html lang="ko">', f'<html lang="{code}">', 1)
             s = re.sub(r'((?:src|href|srcset)=")(img|fonts)/', r'\1../\2/', s)

@@ -561,6 +561,50 @@ a:hover { color: var(--signal); text-decoration-color: currentColor; }
 .linkedin { margin: clamp(20px, 2vw, 32px) 0 0; font-size: clamp(22px, 2.4vw, 36px); font-weight: 300; letter-spacing: -0.02em; }
 .linkedin a { display: inline-flex; align-items: center; min-height: 44px; }
 
+/* ---------- 후원(연락 안) ----------
+   휴대폰(손가락)에서는 송금 앱 버튼을, PC(마우스)에서는 앱 버튼 대신 토스 QR을 보인다.
+   앱 주소(supertoss://, kakaopay://)는 PC에서 눌러도 열리지 않기 때문이다. 복사 버튼은 어디서나 보인다. */
+.support {
+  margin-top: clamp(56px, 6vw, 96px);
+  padding-top: 20px;
+  border-top: 1px solid var(--line-2);
+}
+.support-h { margin: 0; font-size: clamp(22px, 2.4vw, 36px); font-weight: 800; line-height: 1.2; letter-spacing: -0.03em; }
+.account {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px;
+  margin: clamp(20px, 2vw, 28px) 0 0;
+  container-type: inline-size;
+}
+.acc-bank { font-size: clamp(17px, 1.6vw, 22px); font-weight: 600; }
+.acc-no {
+  font-size: clamp(32px, 5.4vw, 76px); font-weight: 860; line-height: 1.05;
+  letter-spacing: -0.03em; font-variant-numeric: tabular-nums;
+  color: var(--signal);
+  white-space: nowrap;
+  -webkit-user-select: all; user-select: all;   /* 복사가 안 될 때 한 번 눌러 번호 전체를 고르게 */
+}
+.acc-name { font-size: clamp(15px, 1.4vw, 19px); color: var(--paper-2); }
+.pay { display: flex; flex-wrap: wrap; gap: 10px; margin-top: clamp(20px, 2vw, 28px); }
+.pay-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 0 22px;
+  border: 1px solid var(--paper); border-radius: 0;
+  background: transparent; color: var(--paper);
+  font: inherit; font-size: 17px; font-weight: 700; letter-spacing: -0.01em;
+  text-decoration: none; white-space: nowrap; cursor: pointer;
+}
+.pay-copy { background: var(--signal); border-color: var(--signal); color: var(--ink); }
+.pay-btn:hover { background: var(--paper); border-color: var(--paper); color: var(--ink); }
+.pay-status { min-height: 1.6em; margin: 12px 0 0; font-size: 15px; line-height: 1.6; color: var(--paper-2); }
+.pay-qr { display: none; margin: clamp(20px, 2vw, 28px) 0 0; }
+.pay-qr img { display: block; width: 148px; height: 148px; }
+.pay-qr figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--paper-2); }
+@media (hover: hover) and (pointer: fine) {
+  .pay-app { display: none; }
+  .pay-qr { display: flex; align-items: flex-end; gap: 16px; }
+  .pay-qr figcaption { max-width: 14em; margin: 0; }
+}
+
 /* ---------- 판권 ---------- */
 .colophon {
   display: flex; flex-wrap: wrap; gap: 4px 28px;
@@ -1063,6 +1107,8 @@ a:hover { color: var(--signal); text-decoration-color: currentColor; }
 
   .mail { font-size: clamp(28px, 8.4vw, 40px); }
   .mail a { font-size: calc(100cqw / 9.7); }
+  .pay-btn { flex: 1 1 auto; padding: 0 16px; }
+  .acc-no { font-size: min(44px, 9cqw); }   /* 숫자 16자가 블록 폭의 약 88%를 넘지 않게 */
 
   .colophon { flex-direction: column; gap: 2px; font-size: 13px; }
 
@@ -1239,4 +1285,7 @@ a:hover { color: var(--signal); text-decoration-color: currentColor; }
     word-break: break-all;
   }
   .docs a, .linkedin a { display: inline; min-height: 0; margin-block: 0; }
+  .pay, .pay-status, .pay-qr { display: none !important; }
+  .support { margin-top: 18pt; padding-top: 8pt; }
+  .acc-no { font-size: 20pt; }
 }
